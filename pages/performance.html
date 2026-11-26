@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>07. Performance &amp; Optimization | FORM / FUNCTION</title>
+    <meta name="description" content="Core Web Vitals (LCP, INP, CLS), font loading, lazy images, caching, and interactive layout stability simulation." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="performance">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Chapter 07 · Craft &amp; Systems</span>
+            <h1>Performance &amp; Core Web Vitals</h1>
+            <p class="lead">
+              Speed is a design material. Target Google's good Core Web Vitals thresholds—LCP &le; 2.5s, INP &le; 200ms, and CLS &le; 0.1—and verify them in real browser diagnostics rather than guessing.
+            </p>
+          </div>
+          <div class="grid-3">
+            <article class="card stack-sm">
+              <span class="mono kicker">LCP &le; 2.5s</span>
+              <h3>Largest Contentful Paint</h3>
+              <p class="field-hint">Measures loading speed of the primary hero headline or image. Avoid lazy-loading above-the-fold hero images.</p>
+            </article>
+            <article class="card stack-sm">
+              <span class="mono kicker">INP &le; 200ms</span>
+              <h3>Interaction to Next Paint</h3>
+              <p class="field-hint">Measures input responsiveness across clicks and keystrokes. Keep JavaScript event handlers lightweight.</p>
+            </article>
+            <article class="card stack-sm">
+              <span class="mono kicker">CLS &le; 0.1</span>
+              <h3>Cumulative Layout Shift</h3>
+              <p class="field-hint">Measures visual stability. Always declare width/height or CSS aspect-ratio on images and media slots.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive CLS Layout Stability Simulator -->
+      <section class="section section-tinted" data-reveal>
+        <div class="container">
+          <div class="grid-2" style="align-items:start;">
+            <div class="stack-md">
+              <span class="kicker">Interactive Stability Simulator</span>
+              <h2>Preventing Cumulative Layout Shift</h2>
+              <p class="prose">
+                Toggle space reservation on or off, then run the simulated media load. When aspect ratio is omitted, late-arriving images violently push text out from under the reader's eyes.
+              </p>
+              <label style="display:flex;align-items:center;gap:0.6rem;font-size:0.9rem;cursor:pointer;">
+                <input id="cls-reserve-toggle" type="checkbox" checked style="width:18px;height:18px;accent-color:var(--accent-primary);" />
+                <span>Reserve explicit 16:9 aspect-ratio before load</span>
+              </label>
+              <div>
+                <button id="cls-simulate-load" type="button" class="btn btn-primary">Simulate Media Load</button>
+              </div>
+            </div>
+            <div id="cls-demo-stage" class="card">
+              <p class="field-hint">Click “Simulate Media Load” to test layout stability.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Performance Checklist Table -->
+      <section class="section" data-reveal>
+        <div class="container stack-md">
+          <h2>Practical Optimization Techniques</h2>
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Asset Type</th><th>Technique</th><th>Target Metric</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Hero Media</td><td>Preload primary visual, use WebP/AVIF, omit loading="lazy"</td><td>LCP</td></tr>
+                <tr><td>Below-Fold Images</td><td>Add loading="lazy", decoding="async", and explicit width/height</td><td>LCP &amp; CLS</td></tr>
+                <tr><td>Web Fonts</td><td>Use font-display: swap, limit families to 2+1, preconnect font origin</td><td>LCP &amp; CLS</td></tr>
+                <tr><td>JavaScript</td><td>Ship native ES modules, defer non-critical work, avoid heavy UI runtimes</td><td>INP &amp; TBT</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="lesson-pager-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>18. Website Quality Evaluation Tool | FORM / FUNCTION</title>
+    <meta name="description" content="Interactive 48-point professional website audit checklist across 12 disciplines with live scoring, localStorage persistence, and Markdown export." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="quality-checklist">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container stack-lg" id="quality-checklist-app">
+          <div class="section-header" style="margin-bottom:0;">
+            <span class="kicker">Chapter 18 · Practice &amp; Evaluation Tool</span>
+            <h1>Website Quality Evaluation Checklist</h1>
+            <p class="lead">
+              Evaluate your own website before launch. Progress saves automatically in your browser, and you can export a clean Markdown audit report at any time.
+            </p>
+          </div>
+
+          <!-- Scoreboard & Controls -->
+          <div class="checklist-summary">
+            <div class="stack-sm">
+              <span class="field-hint">Overall Readiness</span>
+              <strong class="metric-value mono" id="checklist-score-pct">0%</strong>
+              <div class="progress-bar-track"><div id="checklist-progress-bar" class="progress-bar-fill" style="width:0%;"></div></div>
+            </div>
+            <div class="stack-sm">
+              <span class="field-hint">Completed Criteria</span>
+              <strong class="h3 mono" id="checklist-score-count">0 of 48 checks passed</strong>
+              <span class="field-hint mono" id="checklist-critical-count">0 / 16 critical</span>
+            </div>
+            <div class="stack-sm">
+              <label class="field-label" for="checklist-project-name">Project Name</label>
+              <input id="checklist-project-name" class="input" type="text" placeholder="Client Website Redesign" />
+            </div>
+          </div>
+
+          <div class="cluster" style="justify-content:space-between;">
+            <div class="segmented" role="group" aria-label="Filter checklist by priority">
+              <button type="button" class="segmented-btn" data-priority-filter="All" aria-pressed="true">All Priorities</button>
+              <button type="button" class="segmented-btn" data-priority-filter="Critical" aria-pressed="false">Critical Only</button>
+              <button type="button" class="segmented-btn" data-priority-filter="High" aria-pressed="false">High</button>
+              <button type="button" class="segmented-btn" data-priority-filter="Standard" aria-pressed="false">Standard</button>
+            </div>
+            <div class="cluster">
+              <button id="checklist-export-btn" type="button" class="btn btn-primary btn-sm">Export Markdown Report</button>
+              <button id="checklist-reset-btn" type="button" class="btn btn-secondary btn-sm">Reset Checklist</button>
+            </div>
+          </div>
+
+          <div id="checklist-categories-mount" class="grid-2"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="lesson-pager-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

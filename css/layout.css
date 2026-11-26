@@ -1,0 +1,125 @@
+/* ==========================================================================
+   FORM / FUNCTION — Editorial Grid, Containers & Section Rhythm
+   ========================================================================== */
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2.5rem);
+}
+
+.container-narrow {
+  width: 100%;
+  max-width: var(--container-narrow);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+}
+
+.section {
+  padding-block: clamp(3.5rem, 6.5vw, 6rem);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.section:not(:first-child) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 480px;
+}
+
+.section-compact {
+  padding-block: clamp(2.5rem, 4.5vw, 4rem);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.section-tinted {
+  background-color: var(--bg-subtle);
+}
+
+.section-header {
+  display: grid;
+  gap: var(--space-3);
+  margin-bottom: clamp(2rem, 4vw, 3.25rem);
+  max-width: 72ch;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+
+.grid-asymmetric {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: start;
+}
+
+.grid-sidebar {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: start;
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+
+.bento-span-8 { grid-column: span 8; }
+.bento-span-6 { grid-column: span 6; }
+.bento-span-4 { grid-column: span 4; }
+.bento-span-12 { grid-column: span 12; }
+
+.stack-sm { display: grid; gap: var(--space-2); }
+.stack-md { display: grid; gap: var(--space-4); }
+.stack-lg { display: grid; gap: var(--space-6); }
+
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+@media (max-width: 1024px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .grid-sidebar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .bento-span-8,
+  .bento-span-4 {
+    grid-column: span 6;
+  }
+}
+
+@media (max-width: 768px) {
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .grid-asymmetric {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .bento-span-8,
+  .bento-span-6,
+  .bento-span-4,
+  .bento-span-12 {
+    grid-column: span 12;
+  }
+}

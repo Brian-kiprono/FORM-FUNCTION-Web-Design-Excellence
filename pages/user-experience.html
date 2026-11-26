@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>04. User Experience &amp; Navigation | FORM / FUNCTION</title>
+    <meta name="description" content="Information architecture, predictable navigation, form friction reduction, inline validation, and error recovery." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="user-experience">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Chapter 04 · Foundations</span>
+            <h1>User Experience &amp; Navigation</h1>
+            <p class="lead">
+              Usability is measured by how effortlessly a visitor accomplishes their goal. Predictable navigation, clear feedback, and forgiving forms eliminate hesitation.
+            </p>
+          </div>
+          <div class="grid-3">
+            <article class="card stack-sm"><h3>Predictable Architecture</h3><p class="field-hint">Group pages around visitor intent, show active page indicators, and preserve breadcrumbs on deeper layers.</p></article>
+            <article class="card stack-sm"><h3>Friction Reduction</h3><p class="field-hint">Ask only for essential fields, keep labels visible above inputs, and avoid clearing user input after errors.</p></article>
+            <article class="card stack-sm"><h3>Clear Feedback &amp; Recovery</h3><p class="field-hint">Confirm completed actions promptly and pair every error message with a concrete step to resolve it.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Inline Form Validation Demo -->
+      <section class="section section-tinted" data-reveal>
+        <div class="container">
+          <div class="grid-2" style="align-items:start;">
+            <div class="stack-md">
+              <span class="kicker">Interactive UX Demonstration</span>
+              <h2>Forgiving Inline Validation</h2>
+              <p class="prose">
+                Try submitting this form empty or with an invalid email. Notice how error messages appear directly next to each field with <code>aria-describedby</code>, preserve what you typed, and explain exactly how to fix the issue.
+              </p>
+            </div>
+
+            <form id="ux-validation-form" class="card stack-md" novalidate>
+              <div class="field">
+                <label class="field-label" for="ux-name">Full Name</label>
+                <input id="ux-name" class="input" type="text" placeholder="Elena Vance" aria-describedby="ux-name-error" />
+                <span id="ux-name-error" class="field-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label class="field-label" for="ux-email">Work Email</label>
+                <input id="ux-email" class="input" type="email" placeholder="elena@studio.org" aria-describedby="ux-email-error" />
+                <span id="ux-email-error" class="field-error" aria-live="polite"></span>
+              </div>
+              <div class="cluster">
+                <button type="submit" class="btn btn-primary">Validate &amp; Continue</button>
+              </div>
+              <p id="ux-form-status" class="field-hint" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Good vs Poor UX Code Demo -->
+      <section class="section" data-reveal>
+        <div class="container">
+          <div class="demo-frame" data-demo-widget>
+            <div class="demo-toolbar">
+              <div class="segmented" role="group">
+                <button type="button" class="segmented-btn" data-quality-mode="good" data-note="Explicit <label> outside the input stays visible while typing and expands the clickable hit target." aria-pressed="true">Good Practice</button>
+                <button type="button" class="segmented-btn" data-quality-mode="poor" data-note="Placeholder-only inputs vanish as soon as the user types, forcing them to remember what the field required." aria-pressed="false">Poor Practice</button>
+              </div>
+              <div class="cluster">
+                <div class="segmented" role="tablist">
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="preview" aria-selected="true">Live Preview</button>
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="html" aria-selected="false">HTML</button>
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="js" aria-selected="false">JavaScript</button>
+                </div>
+                <button type="button" class="btn btn-sm btn-secondary" data-copy-code>Copy Code</button>
+              </div>
+            </div>
+            <div class="demo-stage" data-demo-pane="preview">
+              <div data-specimen="good" style="max-width:420px;margin-inline:auto;">
+                <div class="field">
+                  <label class="field-label" for="ux-good-phone">Project Budget (USD)</label>
+                  <input id="ux-good-phone" class="input" type="text" placeholder="e.g. 15,000" aria-describedby="ux-good-hint" />
+                  <span id="ux-good-hint" class="field-hint">Approximate range helps scope timeline accurately.</span>
+                </div>
+              </div>
+              <div data-specimen="poor" hidden style="max-width:420px;margin-inline:auto;">
+                <input class="input" type="text" placeholder="Enter budget *" aria-label="Enter budget" />
+                <p class="field-hint" style="margin-top:0.4rem;">Once you type a single digit, the label disappears completely.</p>
+              </div>
+            </div>
+            <pre class="code-panel" data-demo-pane="html" hidden><code>&lt;div class="field"&gt;
+  &lt;label for="budget"&gt;Project Budget (USD)&lt;/label&gt;
+  &lt;input id="budget" type="text" placeholder="e.g. 15,000" aria-describedby="budget-hint" /&gt;
+  &lt;span id="budget-hint"&gt;Approximate range helps scope timeline accurately.&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+            <pre class="code-panel" data-demo-pane="js" hidden><code>form.addEventListener('submit', (event) => {
+  event.preventDefault();
+  if (!emailInput.validity.valid) {
+    emailInput.setAttribute('aria-invalid', 'true');
+    errorText.textContent = 'Enter a valid email address (e.g. name@domain.com).';
+  }
+});</code></pre>
+            <div class="demo-explanation">
+              <strong style="font-size:0.875rem;">Usability Principle</strong>
+              <p class="field-hint" data-specimen-note>Explicit &lt;label&gt; outside the input stays visible while typing and expands the clickable hit target.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="lesson-pager-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

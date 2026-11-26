@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>05. Accessibility (WCAG 2.2 AA) | FORM / FUNCTION</title>
+    <meta name="description" content="Semantic HTML, keyboard navigation, focus indicators, contrast checking, accessible dialogs, and reduced motion." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="accessibility">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Chapter 05 · Foundations · WCAG 2.2 AA</span>
+            <h1>Accessibility as Core Craft</h1>
+            <p class="lead">
+              Accessibility ensures people using keyboards, screen readers, voice control, high-contrast modes, or reduced motion can navigate and operate every control with dignity.
+            </p>
+          </div>
+          <div class="grid-3">
+            <article class="card stack-sm"><h3>Semantic Landmarks</h3><p class="field-hint">Use native &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;button&gt;, and ordered headings before reaching for ARIA.</p></article>
+            <article class="card stack-sm"><h3>Keyboard &amp; Focus Rings</h3><p class="field-hint">Every interactive action must be reachable via Tab/Enter/Space/Escape with a clear :focus-visible outline.</p></article>
+            <article class="card stack-sm"><h3>Dual-Coded Meaning</h3><p class="field-hint">Never rely on hue alone for errors or success; always pair color with explicit text or icon indicators.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Contrast Checker on Accessibility Page too -->
+      <section class="section section-tinted" id="color-contrast-lab" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Laboratory G · Contrast &amp; Luminance</span>
+            <h2>Live WCAG 2.2 Contrast Checker</h2>
+            <p class="lead">Verify 4.5:1 normal text and 3.0:1 large text compliance before finalizing palette tokens.</p>
+          </div>
+          <div class="lab-shell">
+            <div class="lab-controls">
+              <div class="field">
+                <label class="field-label" for="lab-fg-color">Foreground (<span class="mono" id="lab-fg-hex">#141413</span>)</label>
+                <input id="lab-fg-color" type="color" value="#141413" style="width:100%;height:42px;border:1px solid var(--border-strong);border-radius:var(--radius-sm);background:none;" />
+              </div>
+              <div class="field">
+                <label class="field-label" for="lab-bg-color">Background (<span class="mono" id="lab-bg-hex">#FFFFFF</span>)</label>
+                <input id="lab-bg-color" type="color" value="#FFFFFF" style="width:100%;height:42px;border:1px solid var(--border-strong);border-radius:var(--radius-sm);background:none;" />
+              </div>
+              <button id="lab-color-swap" type="button" class="btn btn-secondary btn-sm">Swap Colors</button>
+              <div class="cluster">
+                <button type="button" class="btn btn-ghost btn-sm" data-color-preset data-fg="#141413" data-bg="#FFFFFF">High Contrast</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-color-preset data-fg="#B4431E" data-bg="#F8F6F1">Accent on Paper</button>
+              </div>
+            </div>
+            <div class="lab-preview">
+              <div id="lab-contrast-preview" class="card stack-sm" style="padding:1.75rem;">
+                <h3 class="h3" style="color:inherit;">Keyboard &amp; Screen-Reader Friendly Specimen</h3>
+                <p style="color:inherit;">Try pressing <kbd class="mono">Tab</kbd> across this page to inspect visible focus outlines on every link, button, and input.</p>
+              </div>
+              <div class="grid-4">
+                <div class="card-recessed stack-sm"><span class="field-hint">Ratio</span><strong class="mono h3" id="lab-contrast-ratio">18.4:1</strong></div>
+                <div class="card-recessed stack-sm"><span class="field-hint">AA Normal</span><span id="lab-wcag-aa-normal" class="state-tag state-tag-good">Pass</span></div>
+                <div class="card-recessed stack-sm"><span class="field-hint">AA Large</span><span id="lab-wcag-aa-large" class="state-tag state-tag-good">Pass</span></div>
+                <div class="card-recessed stack-sm"><span class="field-hint">AAA Normal</span><span id="lab-wcag-aaa-normal" class="state-tag state-tag-good">Pass</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Semantic Button vs Div-Soup Good/Bad Demo -->
+      <section class="section" data-reveal>
+        <div class="container">
+          <div class="demo-frame" data-demo-widget>
+            <div class="demo-toolbar">
+              <div class="segmented" role="group">
+                <button type="button" class="segmented-btn" data-quality-mode="good" data-note="Native <button> provides automatic Tab focus, Enter/Space activation, disabled state semantics, and screen-reader role." aria-pressed="true">Good Practice</button>
+                <button type="button" class="segmented-btn" data-quality-mode="poor" data-note="A clickable <div> is invisible to keyboard Tab order and screen readers unless dozens of manual ARIA/keydown patches are added." aria-pressed="false">Poor Practice</button>
+              </div>
+              <div class="cluster">
+                <div class="segmented" role="tablist">
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="preview" aria-selected="true">Live Preview</button>
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="html" aria-selected="false">HTML</button>
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="css" aria-selected="false">CSS</button>
+                </div>
+                <button type="button" class="btn btn-sm btn-secondary" data-copy-code>Copy Code</button>
+              </div>
+            </div>
+            <div class="demo-stage" data-demo-pane="preview">
+              <div data-specimen="good" class="cluster">
+                <button type="button" class="btn btn-primary" data-trigger-toast="Activated via click, Enter, or Space cleanly.">Semantic &lt;button&gt; Action</button>
+                <span class="field-hint">Press Tab to focus, then press Enter or Space.</span>
+              </div>
+              <div data-specimen="poor" hidden class="cluster">
+                <div id="demo-div-trap" style="padding:0.55rem 1rem;background:var(--bg-subtle);border:1px solid var(--border-strong);border-radius:6px;cursor:pointer;">Clickable &lt;div&gt; Trap</div>
+                <span class="field-hint">Try reaching this &lt;div&gt; using only the Tab key—it is completely skipped.</span>
+              </div>
+            </div>
+            <pre class="code-panel" data-demo-pane="html" hidden><code>&lt;!-- Good: Native interactive element --&gt;
+&lt;button type="button" class="action-btn"&gt;Publish Specification&lt;/button&gt;
+
+&lt;!-- Poor: Non-semantic clickable container --&gt;
+&lt;div class="action-btn" onclick="publish()"&gt;Publish Specification&lt;/div&gt;</code></pre>
+            <pre class="code-panel" data-demo-pane="css" hidden><code>:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgba(180, 67, 30, 0.35);
+}</code></pre>
+            <div class="demo-explanation">
+              <strong style="font-size:0.875rem;">WCAG Guidance</strong>
+              <p class="field-hint" data-specimen-note>Native &lt;button&gt; provides automatic Tab focus, Enter/Space activation, disabled state semantics, and screen-reader role.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="lesson-pager-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

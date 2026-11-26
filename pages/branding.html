@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>10. Branding &amp; Visual Identity | FORM / FUNCTION</title>
+    <meta name="description" content="Brand personality, color systems, typography voice, art direction, and interactive brand identity calibration." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="branding">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container">
+          <div class="grid-asymmetric">
+            <div class="stack-md">
+              <span class="kicker">Chapter 10 · Craft &amp; Systems</span>
+              <h1>Branding &amp; Visual Identity</h1>
+              <p class="lead">
+                A website's visual identity should emerge from its domain—not generic template trends. Color temperature, corner radius, typographic contrast, and photography tone all communicate personality before a single word is read.
+              </p>
+            </div>
+            <figure class="stack-sm">
+              <div class="media-frame aspect-16-9">
+                <picture>
+                  <source srcset="/src/assets/images/spatial_craft_sculpture_1795692704231.webp" type="image/webp" />
+                  <img src="/src/assets/images/spatial_craft_sculpture_1795692704231.jpg" alt="Minimalist bronze and matte basalt geometric gallery sculpture on limestone plinth" width="1280" height="720" decoding="async" />
+                </picture>
+              </div>
+              <figcaption class="figure-caption">Consistent material palettes create unmistakable visual coherence.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Brand Identity Switcher -->
+      <section class="section section-tinted" id="brand-identity-lab" data-reveal>
+        <div class="container stack-md">
+          <div class="section-header" style="margin-bottom:0;">
+            <span class="kicker">Interactive Brand Calibration</span>
+            <h2>Domain-Calibrated Identity Switcher</h2>
+            <p class="lead">Switch industry archetypes to see how typography, surface temperature, accent hue, and border radius work together as one coherent system.</p>
+          </div>
+
+          <div class="segmented" role="group" aria-label="Brand identity preset">
+            <button type="button" class="segmented-btn" data-brand-preset="editorial" aria-pressed="true">Editorial Monograph</button>
+            <button type="button" class="segmented-btn" data-brand-preset="civic" aria-pressed="false">Civic Infrastructure</button>
+            <button type="button" class="segmented-btn" data-brand-preset="craft" aria-pressed="false">Precision Atelier</button>
+          </div>
+
+          <div id="brand-preview-card" class="card stack-md" style="max-width:680px;background:#F8F6F1;color:#141413;border-radius:4px;padding:2.25rem;transition:all 260ms var(--ease-out-expo);">
+            <h3 id="brand-preview-title" style="font-family:var(--font-display);font-size:2rem;color:inherit;">Monograph Quarterly</h3>
+            <p id="brand-preview-copy" style="color:inherit;opacity:0.86;max-width:52ch;">
+              Long-form architectural criticism printed on archival stock and typeset for quiet focus.
+            </p>
+            <div>
+              <button id="brand-preview-cta" type="button" class="btn" style="background:#B4431E;color:#FFFFFF;border-radius:4px;" data-trigger-toast="Brand preset CTA verified.">Read Issue 14</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="lesson-pager-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

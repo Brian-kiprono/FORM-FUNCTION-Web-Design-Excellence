@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>14. Security &amp; Privacy | FORM / FUNCTION</title>
+    <meta name="description" content="HTTPS, XSS prevention, safe DOM updates, CSP, API key protection, and clear boundaries between frontend and server security." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="security-privacy">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Chapter 14 · Engineering &amp; Trust</span>
+            <h1>Security &amp; Privacy Boundaries</h1>
+            <p class="lead">
+              Responsible frontend engineers prevent DOM-based XSS, avoid exposing credentials, and respect visitor privacy—while clearly recognizing which controls must live on a trusted server.
+            </p>
+          </div>
+
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Concern</th><th>Frontend Responsibility</th><th>Required Server Responsibility</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>XSS Prevention</td><td>Use textContent or safe DOM APIs instead of raw innerHTML</td><td>Sanitize persisted rich text &amp; send Content-Security-Policy headers</td></tr>
+                <tr><td>Auth &amp; Secrets</td><td>Never embed API secrets or private keys in client JS</td><td>Verify sessions, enforce RBAC, and proxy secret API calls</td></tr>
+                <tr><td>SQL Injection &amp; CSRF</td><td>Send CSRF tokens &amp; validate user input ergonomics</td><td>Use parameterized SQL queries &amp; HttpOnly/SameSite cookies</td></tr>
+                <tr><td>Transport &amp; Links</td><td>Add rel="noopener noreferrer" on target="_blank" links</td><td>Enforce HTTPS, HSTS, and strict CORS origins</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tinted" data-reveal>
+        <div class="container">
+          <div class="demo-frame" data-demo-widget>
+            <div class="demo-toolbar">
+              <strong style="font-size:0.875rem;">Safe DOM Rendering: textContent vs. innerHTML</strong>
+              <div class="cluster">
+                <div class="segmented" role="tablist">
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="js" aria-selected="true">JavaScript</button>
+                </div>
+                <button type="button" class="btn btn-sm btn-secondary" data-copy-code>Copy Code</button>
+              </div>
+            </div>
+            <pre class="code-panel" data-demo-pane="js"><code>// SAFE: Renders untrusted user input strictly as plain text
+const heading = document.createElement('h3');
+heading.textContent = userInput;
+container.replaceChildren(heading);
+
+// UNSAFE: Allows injected &lt;img onerror="..."&gt; script execution
+// container.innerHTML = `&lt;h3&gt;${userInput}&lt;/h3&gt;`;</code></pre>
+            <div class="demo-explanation">
+              <strong style="font-size:0.875rem;">Architectural Honesty</strong>
+              <p class="field-hint">Because FORM / FUNCTION is a purely static frontend site, it collects zero personal analytics, stores only local UI preferences in localStorage, and never embeds third-party tracking scripts.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="lesson-pager-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

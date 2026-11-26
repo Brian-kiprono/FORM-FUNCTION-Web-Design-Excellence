@@ -1,0 +1,1426 @@
+# PROJECT MASTER INSTRUCTIONS: BUILD AN EXCEPTIONAL PROFESSIONAL WEB DESIGN KNOWLEDGE & INTERACTIVE SHOWCASE WEBSITE
+
+## 1. PROJECT OVERVIEW
+
+We are going to build an exceptionally designed, premium-quality, educational and interactive website dedicated to demonstrating, explaining, and showcasing professional web design best practices, principles, standards, techniques, and methodologies.
+
+The website must demonstrate the actual principles it teaches.
+
+This is not supposed to be an ordinary blog, documentation website, generic portfolio, or collection of tutorials.
+
+It should be a sophisticated combination of:
+
+- Professional web design knowledge platform.
+- Interactive web design learning experience.
+- Premium digital editorial publication.
+- Design systems showcase.
+- Interactive UI component laboratory.
+- Web design inspiration and reference library.
+- Professional website quality standards guide.
+- Practical demonstrations of modern web design techniques.
+
+The central objective is to create a website where visitors can learn professional web design principles much faster by seeing them demonstrated visually, interacting with real examples, comparing good and bad implementations, and reading concise explanations of why particular practices matter.
+
+Every major web design principle must be represented through actual website sections and working demonstrations.
+
+The website should become an impressive portfolio project that I can publish on GitHub, showcase to potential clients, share on social media, and use when explaining professional web design to other people.
+
+I want this project developed entirely through clean, professional, maintainable code.
+
+## 2. TECHNOLOGY RESTRICTIONS
+
+Use the following technologies:
+
+### Core technologies
+- HTML5.
+- CSS3.
+- Vanilla JavaScript (ES6+).
+
+### Optional enhancement libraries
+- Three.js for carefully selected 3D visual experiences.
+- GSAP for advanced animations and transitions.
+- GSAP ScrollTrigger for carefully controlled scroll-based interactions.
+
+### Important restrictions
+
+1. Do not use React.
+2. Do not use Next.js.
+3. Do not use Vue.
+4. Do not use Angular.
+5. Do not use Svelte.
+6. Do not use Tailwind CSS.
+7. Do not use Bootstrap.
+8. Do not use jQuery.
+9. Do not use unnecessary UI frameworks.
+10. Do not introduce a backend unless a genuinely necessary feature requires one.
+
+Everything should be implemented using native HTML, CSS, and JavaScript.
+
+Three.js and GSAP are optional enhancements, not dependencies that must be used everywhere.
+
+Use native browser capabilities wherever they are sufficient.
+
+We want to demonstrate the power of properly written HTML, CSS, and JavaScript without relying on large frameworks.
+
+Use ES modules, CSS custom properties, semantic HTML, reusable JavaScript modules, and clean architectural patterns.
+
+## 3. PROJECT DESIGN PHILOSOPHY
+
+The website must communicate professionalism, sophistication, confidence, originality, and technical excellence.
+
+I specifically do not want a website that looks excessively flashy, childish, unnecessarily futuristic, or overloaded with animations.
+
+I want a design that feels:
+
+- Premium.
+- Timeless.
+- Elegant.
+- Minimal.
+- Sophisticated.
+- Modern.
+- Editorial.
+- Intelligent.
+- Extremely well organized.
+- Technically impressive.
+- Visually memorable.
+
+Think of an exceptional combination of an award-winning digital publication, a premium creative studio website, and a modern interactive educational platform.
+
+However, do not copy any existing website. Establish an original visual identity.
+
+### Visual direction
+
+Use a carefully balanced design language.
+
+Recommended starting direction:
+
+- Deep charcoal or sophisticated near-black backgrounds for selected sections.
+- Warm off-white or neutral backgrounds for reading-intensive sections.
+- Carefully selected accent colors.
+- Sophisticated typography.
+- Generous whitespace.
+- Refined grid compositions.
+- Editorial layouts.
+- Beautifully organized cards.
+- Subtle borders.
+- Carefully controlled shadows.
+- Elegant image treatments.
+- Smooth but restrained interactions.
+
+Use a maximum of two or three complementary font families unless there is a strong design reason to introduce another.
+
+Use professional typography such as a sophisticated sans-serif paired with an editorial serif where appropriate.
+
+Do not make everything rounded. Establish a consistent and intentional border-radius system.
+
+Do not apply gradients to everything.
+
+Avoid unnecessary glassmorphism.
+
+Avoid excessive neon colors.
+
+Avoid excessive glowing effects.
+
+Avoid unnecessary floating objects.
+
+Avoid animations that exist merely to impress.
+
+Every design decision must have a clear purpose.
+
+## 4. PROJECT ARCHITECTURE: ONE WEBSITE, MULTIPLE CONNECTED PAGES
+
+I recommend developing this as one cohesive multi-page website rather than placing the entire educational experience on one excessively long page.
+
+The website must have a consistent navigation system, design system, typography, visual language, and component architecture.
+
+Each page should have its own purpose while remaining part of the same experience.
+
+### Proposed website pages
+
+#### PAGE 1: HOME — The Main Experience
+
+This is the primary landing page.
+
+It should immediately communicate what the platform is about.
+
+Include:
+
+1. Premium navigation.
+2. An exceptionally designed hero section.
+3. A clear headline communicating the platform's purpose.
+4. A concise supporting description.
+5. Primary and secondary calls to action.
+6. An attractive visual demonstration of professional web design.
+7. An introduction to the design philosophy.
+8. A showcase of the major web design principles.
+9. An interactive preview of the design system.
+10. Featured educational topics.
+11. A section demonstrating good versus bad design.
+12. A featured interactive UI demonstration.
+13. A website design quality overview.
+14. A carefully designed final CTA.
+15. A comprehensive professional footer.
+
+The homepage should not explain absolutely everything. Its purpose is to introduce the experience and direct visitors to the relevant learning sections.
+
+#### PAGE 2: DESIGN FUNDAMENTALS
+
+Explain and demonstrate:
+
+- Visual hierarchy.
+- Typography.
+- Color theory.
+- Spacing and whitespace.
+- Alignment.
+- Composition.
+- Consistency.
+- Visual rhythm.
+- Contrast.
+- Design balance.
+
+For every principle:
+
+- Provide a clear heading.
+- Explain what it means.
+- Explain why it matters.
+- Show a practical visual example.
+- Show a poor implementation where useful.
+- Show the improved implementation.
+- Explain the difference.
+- Provide practical implementation advice.
+
+Include interactive typography and color demonstrations.
+
+#### PAGE 3: LAYOUT AND COMPOSITION
+
+Cover:
+
+- Grid systems.
+- CSS Grid.
+- Flexbox.
+- Content width.
+- Layout proportions.
+- Section organization.
+- Card layouts.
+- Bento grids.
+- Asymmetrical compositions.
+- Visual rhythm.
+- Editorial layouts.
+- Alignment.
+- Responsive composition.
+
+Include actual working layout demonstrations.
+
+Visitors should be able to see how different grid configurations change a composition.
+
+#### PAGE 4: RESPONSIVE WEB DESIGN
+
+Cover:
+
+- Mobile-first design.
+- Responsive layouts.
+- Breakpoints.
+- Flexible units.
+- Fluid typography.
+- Responsive grids.
+- Responsive images.
+- Mobile navigation.
+- Tablet layouts.
+- Large displays.
+- Orientation changes.
+- Overflow prevention.
+
+Create an interactive responsive preview laboratory.
+
+Allow visitors to switch between mobile, tablet, laptop, and desktop preview sizes.
+
+Demonstrate how the same interface adapts to different screen sizes.
+
+Use actual responsive CSS rather than merely showing screenshots.
+
+#### PAGE 5: USER EXPERIENCE AND NAVIGATION
+
+Cover:
+
+- Information architecture.
+- User journeys.
+- Navigation systems.
+- Predictability.
+- Usability.
+- Friction reduction.
+- Feedback.
+- Error prevention.
+- Recovery.
+- Calls to action.
+- Search.
+- Breadcrumbs.
+- Forms.
+- Interaction patterns.
+
+Create practical interactive demonstrations of good and poor UX.
+
+#### PAGE 6: ACCESSIBILITY
+
+Use WCAG 2.2 Level AA as the target baseline.
+
+Cover:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Screen readers.
+- Alternative text.
+- Color contrast.
+- Accessible forms.
+- Focus indicators.
+- Heading structures.
+- Accessible dialogs.
+- Touch targets.
+- Reduced motion.
+- Accessible error messages.
+
+Create an interactive contrast checker.
+
+Demonstrate keyboard navigation and accessible component implementations.
+
+Explain why accessibility is an essential part of professional web design.
+
+#### PAGE 7: ANIMATION AND INTERACTION DESIGN
+
+Cover:
+
+- Micro-interactions.
+- Hover effects.
+- Active states.
+- Page transitions.
+- Scroll-triggered animations.
+- GSAP.
+- ScrollTrigger.
+- Easing.
+- Motion hierarchy.
+- Parallax.
+- Interactive backgrounds.
+- Loading animations.
+- Reduced-motion support.
+
+Include real demonstrations.
+
+Visitors should be able to interact with buttons, cards, navigation elements, and animated components.
+
+Explain when animations are appropriate and when they become distractions.
+
+#### PAGE 8: PERFORMANCE AND OPTIMIZATION
+
+Cover:
+
+- Image optimization.
+- WebP.
+- AVIF.
+- Lazy loading.
+- Font optimization.
+- JavaScript optimization.
+- CSS optimization.
+- Code splitting concepts.
+- Browser caching.
+- CDN usage.
+- Rendering performance.
+- Core Web Vitals.
+- Layout stability.
+- Network efficiency.
+
+Include an interactive performance education section explaining LCP, INP, and CLS.
+
+Do not fabricate performance scores or claim that an example has been independently tested.
+
+#### PAGE 9: IMAGES, MEDIA AND VISUAL ASSETS
+
+Cover:
+
+- Image quality.
+- Image compression.
+- Responsive images.
+- Image aspect ratios.
+- Object-fit.
+- Object-position.
+- SVG.
+- Iconography.
+- Illustrations.
+- Video optimization.
+- Background media.
+- Alternative text.
+
+Provide practical examples of image treatment and optimization.
+
+#### PAGE 10: CONTENT DESIGN AND COPYWRITING
+
+Cover:
+
+- Content hierarchy.
+- Headlines.
+- Supporting descriptions.
+- Readability.
+- Scannability.
+- Paragraph lengths.
+- Editorial structure.
+- Brand voice.
+- Calls to action.
+- Content organization.
+- Information clarity.
+
+Include before-and-after copywriting demonstrations.
+
+#### PAGE 11: BRANDING AND VISUAL IDENTITY
+
+Cover:
+
+- Brand identity.
+- Brand personality.
+- Color systems.
+- Typography systems.
+- Visual language.
+- Photography direction.
+- Iconography.
+- Consistency.
+- Industry-specific design direction.
+
+Include a small interactive brand identity demonstration.
+
+#### PAGE 12: UI COMPONENT DESIGN SYSTEM
+
+Create a complete component showcase.
+
+Demonstrate:
+
+- Buttons.
+- Inputs.
+- Textareas.
+- Select menus.
+- Dropdowns.
+- Cards.
+- Modals.
+- Dialogs.
+- Tabs.
+- Accordions.
+- Tooltips.
+- Toast notifications.
+- Navigation.
+- Breadcrumbs.
+- Pagination.
+- Search.
+- Tables.
+- Loading states.
+- Empty states.
+- Error states.
+- Success states.
+
+Every component should demonstrate its relevant states and accessibility requirements.
+
+#### PAGE 13: SEO AND CONTENT DISCOVERABILITY
+
+Cover:
+
+- Technical SEO.
+- On-page SEO.
+- Semantic HTML.
+- Metadata.
+- Page titles.
+- Meta descriptions.
+- Heading hierarchy.
+- Structured data.
+- Canonical URLs.
+- Sitemaps.
+- Internal linking.
+- Image optimization.
+- Search intent.
+
+#### PAGE 14: CONVERSION RATE OPTIMIZATION
+
+Cover:
+
+- Conversion goals.
+- Value propositions.
+- CTA placement.
+- Trust signals.
+- Testimonials.
+- Case studies.
+- Pricing presentation.
+- Form optimization.
+- Checkout usability.
+- Ethical conversion practices.
+- A/B testing fundamentals.
+
+#### PAGE 15: SECURITY AND PRIVACY
+
+Cover:
+
+- HTTPS.
+- Input validation.
+- Input sanitization.
+- XSS prevention.
+- SQL injection concepts.
+- CSRF protection.
+- Secure authentication principles.
+- API key protection.
+- Cookie security.
+- Privacy.
+- Consent.
+- Third-party scripts.
+
+Explain which security responsibilities require server-side implementation, since this project itself is frontend-only.
+
+#### PAGE 16: BROWSER COMPATIBILITY AND CODE QUALITY
+
+Cover:
+
+- Browser compatibility.
+- Valid HTML.
+- CSS maintainability.
+- JavaScript quality.
+- Error handling.
+- Semantic markup.
+- Fallbacks.
+- Progressive enhancement.
+- Console errors.
+- Cross-device testing.
+
+#### PAGE 17: ADVANCED AND CREATIVE WEB DESIGN
+
+This should be one of the most visually impressive pages.
+
+Demonstrate:
+
+- Three-dimensional interfaces.
+- Three.js.
+- React-free 3D implementation using Three.js directly.
+- Interactive storytelling.
+- Scrollytelling.
+- Advanced typography.
+- Asymmetrical composition.
+- Bento layouts.
+- Dynamic backgrounds.
+- Interactive data visualization.
+- Custom cursor concepts.
+- Magnetic interactions.
+- Cinematic transitions.
+- Advanced image treatments.
+
+Use Three.js only where it provides genuine value.
+
+This page should demonstrate that HTML, CSS, and vanilla JavaScript can produce sophisticated experiences without a frontend framework.
+
+#### PAGE 18: DESIGN WORKFLOW
+
+Explain the complete professional website design process:
+
+1. Research.
+2. Discovery.
+3. Information architecture.
+4. Content strategy.
+5. Wireframing.
+6. Visual direction.
+7. Design system.
+8. High-fidelity design.
+9. Development.
+10. Interaction implementation.
+11. Responsive optimization.
+12. Quality assurance.
+13. Launch.
+14. Monitoring.
+15. Continuous improvement.
+
+Include a visual workflow timeline.
+
+#### PAGE 19: WEBSITE QUALITY CHECKLIST
+
+Create an interactive checklist covering:
+
+- Visual design.
+- Layout.
+- Responsiveness.
+- UX.
+- Accessibility.
+- Performance.
+- SEO.
+- Security.
+- Browser compatibility.
+- Content.
+- Functionality.
+- Launch readiness.
+
+Visitors should be able to tick completed requirements and see their progress.
+
+The checklist should be fully functional using vanilla JavaScript.
+
+#### PAGE 20: RESOURCES AND REFERENCES
+
+Provide a carefully organized directory of reputable resources.
+
+Include:
+
+- Official documentation.
+- Accessibility standards.
+- Web development learning resources.
+- UX research.
+- Design inspiration.
+- Performance tools.
+- SEO documentation.
+- Typography resources.
+- Image optimization tools.
+
+Use genuine links and explain what each resource offers.
+
+Do not invent references or misleading recommendations.
+
+---
+
+## 5. AN ESSENTIAL REQUIREMENT: EVERY PRINCIPLE MUST BE DEMONSTRATED AND EXPLAINED
+
+This is one of the most important requirements of the entire project.
+
+I do not want a website that simply lists design principles in paragraphs.
+
+Every major principle should be represented through a combination of:
+
+1. Principle name.
+2. Short explanation.
+3. Why it matters.
+4. Practical visual demonstration.
+5. Good implementation.
+6. Poor implementation where relevant.
+7. Technical explanation.
+8. Practical recommendation.
+9. Relevant code example where useful.
+
+For example:
+
+### Demonstration: Visual Hierarchy
+
+Show two actual interface examples.
+
+Example A:
+- Headings have no meaningful size differences.
+- Everything has similar visual weight.
+- The CTA is difficult to identify.
+- Content is poorly organized.
+
+Example B:
+- Clear heading hierarchy.
+- Deliberate typography.
+- Appropriate contrast.
+- Organized spacing.
+- Clearly identifiable primary CTA.
+
+Then explain exactly why Example B is more effective.
+
+Apply this approach to the other important principles.
+
+The examples should be actual HTML and CSS components, not merely static pictures.
+
+Use small labels such as:
+
+- GOOD PRACTICE.
+- POOR PRACTICE.
+- WHY IT MATTERS.
+- LIVE DEMONSTRATION.
+- IMPLEMENTATION.
+- PROFESSIONAL TIP.
+
+Do not overwhelm the interface with labels.
+
+The educational content should be concise, accurate, easy to understand, and technically useful.
+
+## 6. INTERACTIVE DESIGN LABORATORY
+
+I want a dedicated interactive laboratory that visitors can use to experiment with web design.
+
+Develop practical tools such as:
+
+### A. Typography laboratory
+- Change font sizes.
+- Change font weights.
+- Adjust line heights.
+- Adjust letter spacing.
+- Compare font combinations.
+
+### B. Color laboratory
+- Change foreground and background colors.
+- Display contrast ratios.
+- Indicate WCAG contrast compliance.
+- Show color combinations.
+
+### C. Spacing laboratory
+- Adjust padding.
+- Adjust margins.
+- Change gaps.
+- Compare spacing configurations.
+
+### D. Responsive layout laboratory
+- Switch between viewport sizes.
+- Experiment with column counts.
+- Observe layout changes.
+- Demonstrate responsive behavior.
+
+### E. Component laboratory
+- Interact with buttons.
+- Change button sizes.
+- Change button styles.
+- Test hover states.
+- Test disabled states.
+- Test loading states.
+
+### F. Animation laboratory
+- Demonstrate easing.
+- Change animation duration.
+- Compare transitions.
+- Play and pause demonstrations.
+- Show reduced-motion behavior.
+
+### G. Accessibility laboratory
+- Demonstrate keyboard focus.
+- Check color contrast.
+- Show semantic markup examples.
+- Explain accessible controls.
+
+These tools should be implemented using HTML, CSS, and JavaScript.
+
+Do not introduce a backend simply to build these demonstrations.
+
+Where appropriate, use localStorage to preserve visitors' settings and preferences.
+
+## 7. NAVIGATION AND USER EXPERIENCE
+
+Develop a sophisticated global navigation system.
+
+Desktop navigation should be clean, elegant, and easy to understand.
+
+Mobile navigation should be intentionally designed rather than simply shrinking the desktop navigation.
+
+Consider:
+
+- A premium navigation bar.
+- A well-organized mega menu where justified.
+- Clear active-page indicators.
+- Search functionality.
+- Mobile navigation drawer.
+- Breadcrumbs on deeper pages.
+- Table of contents on long educational pages.
+- Scroll progress indicators where useful.
+- Back-to-top functionality.
+- Previous and next lesson navigation.
+- Related topics.
+- Consistent footer navigation.
+
+All navigation controls must work.
+
+Avoid dead buttons and decorative controls that pretend to perform actions.
+
+## 8. DESIGN SYSTEM
+
+Create a reusable design system before implementing the entire website.
+
+Define:
+
+### Colors
+- Primary.
+- Secondary.
+- Accent.
+- Background.
+- Surface.
+- Elevated surface.
+- Primary text.
+- Secondary text.
+- Muted text.
+- Borders.
+- Success.
+- Warning.
+- Error.
+- Information.
+
+### Typography
+- Font families.
+- Font sizes.
+- Font weights.
+- Line heights.
+- Letter spacing.
+- Heading styles.
+- Body styles.
+- Caption styles.
+
+### Spacing
+Establish a consistent spacing scale.
+
+### Layout
+Define:
+- Container widths.
+- Grid systems.
+- Columns.
+- Gutters.
+- Breakpoints.
+- Section spacing.
+
+### Components
+Define:
+- Buttons.
+- Cards.
+- Inputs.
+- Navigation.
+- Badges.
+- Dialogs.
+- Modals.
+- Tooltips.
+- Tabs.
+- Accordions.
+
+### Effects
+Define:
+- Shadows.
+- Borders.
+- Border radii.
+- Transitions.
+- Easing.
+- Focus states.
+
+Use CSS custom properties for the design tokens.
+
+Never create unrelated styles independently for every page.
+
+## 9. RESPONSIVE DESIGN REQUIREMENTS
+
+The website must work exceptionally well on:
+
+- Small mobile phones.
+- Standard mobile phones.
+- Large mobile phones.
+- Tablets.
+- Laptops.
+- Desktop monitors.
+- Large desktop displays.
+
+Use fluid layouts and sensible breakpoints.
+
+Use clamp(), min(), max(), CSS Grid, Flexbox, and relative units appropriately.
+
+Prevent horizontal overflow.
+
+Maintain readable typography.
+
+Ensure buttons and controls are comfortable to use on touchscreens.
+
+Ensure complex visual demonstrations adapt appropriately.
+
+Do not assume that desktop-first layouts will automatically work on mobile.
+
+Test the actual implementation at multiple viewport dimensions.
+
+## 10. ANIMATION AND THREE.JS STRATEGY
+
+Use GSAP and Three.js selectively.
+
+### GSAP
+
+Use GSAP for:
+- Refined entrance animations.
+- Selected scroll-triggered animations.
+- Carefully controlled transitions.
+- Complex but meaningful motion.
+- Selected interactive demonstrations.
+
+### Three.js
+
+Use Three.js for:
+- A distinctive hero visual if appropriate.
+- A sophisticated interactive 3D demonstration.
+- Selected educational visualizations.
+- One or two memorable advanced demonstrations.
+
+Do not turn every page into a 3D experience.
+
+Avoid excessive WebGL usage.
+
+Provide fallbacks when WebGL is unavailable.
+
+Optimize rendering and dispose of Three.js resources properly.
+
+Support reduced-motion preferences.
+
+Keep the experience smooth and accessible.
+
+The website must remain useful and attractive even if JavaScript animations or 3D features are unavailable.
+
+## 11. PERFORMANCE REQUIREMENTS
+
+Performance is a major priority.
+
+Target Google's good Core Web Vitals thresholds:
+
+- LCP: 2.5 seconds or less.
+- INP: 200 milliseconds or less.
+- CLS: 0.1 or less.
+
+These are targets to validate through actual testing, not guaranteed outcomes.
+
+Implement:
+
+- Optimized images.
+- Appropriate image formats.
+- Lazy loading.
+- Efficient font loading.
+- Minimal JavaScript.
+- Efficient CSS.
+- Deferred non-critical scripts.
+- Responsive image loading.
+- Proper asset dimensions.
+- Efficient animation techniques.
+- Reduced unnecessary DOM manipulation.
+- Efficient event handling.
+- Appropriate caching when deployed.
+
+Avoid:
+- Unnecessary libraries.
+- Oversized images.
+- Excessive DOM elements.
+- Continuous expensive animations.
+- Unnecessary video backgrounds.
+- Excessive third-party scripts.
+
+## 12. ACCESSIBILITY AND SEMANTIC HTML
+
+Implement semantic HTML throughout.
+
+Use appropriate:
+- header.
+- nav.
+- main.
+- section.
+- article.
+- aside.
+- footer.
+- button.
+- form.
+- label.
+- fieldset.
+- legend.
+
+Ensure:
+
+- Keyboard accessibility.
+- Visible focus indicators.
+- Correct heading hierarchy.
+- Accessible labels.
+- Appropriate alternative text.
+- Sufficient contrast.
+- Accessible dialogs.
+- Reduced-motion support.
+- Screen-reader-friendly interactions.
+- Appropriate ARIA only when necessary.
+
+Target WCAG 2.2 AA.
+
+Do not use ARIA as a replacement for correct semantic HTML.
+
+## 13. SEO REQUIREMENTS
+
+Every page should have:
+
+- Unique title.
+- Appropriate meta description.
+- Correct heading hierarchy.
+- Semantic content.
+- Descriptive URLs.
+- Relevant internal links.
+- Appropriate canonical metadata.
+- Social sharing metadata.
+- Appropriate structured data where justified.
+
+Create:
+- sitemap.xml.
+- robots.txt.
+- favicon assets.
+- Open Graph metadata.
+
+Ensure important educational content is available in the initial HTML rather than relying exclusively on JavaScript-generated content.
+
+## 14. SECURITY AND PRIVACY
+
+Although the website is primarily frontend-based, implement responsible security practices.
+
+- Do not expose secret credentials.
+- Avoid unsafe HTML injection.
+- Sanitize untrusted content where necessary.
+- Use safe DOM manipulation.
+- Avoid unnecessary data collection.
+- Avoid unnecessary third-party tracking.
+- Implement appropriate Content Security Policy considerations.
+- Validate external links.
+- Use HTTPS when deployed.
+- Respect visitor privacy.
+
+Do not claim that frontend-only security can replace server-side security.
+
+## 15. FILE AND FOLDER STRUCTURE
+
+Use the following clean, scalable structure.
+
+```text
+web-design-excellence/
+│
+├── index.html
+├── 404.html
+├── sitemap.xml
+├── robots.txt
+├── favicon.ico
+│
+├── pages/
+│   ├── fundamentals.html
+│   ├── layout-composition.html
+│   ├── responsive-design.html
+│   ├── user-experience.html
+│   ├── accessibility.html
+│   ├── animation-interaction.html
+│   ├── performance.html
+│   ├── images-media.html
+│   ├── content-design.html
+│   ├── branding.html
+│   ├── component-library.html
+│   ├── seo.html
+│   ├── conversion-optimization.html
+│   ├── security-privacy.html
+│   ├── browser-compatibility.html
+│   ├── advanced-design.html
+│   ├── design-workflow.html
+│   ├── quality-checklist.html
+│   └── resources.html
+│
+├── components/
+│   ├── navigation/
+│   │   ├── navigation.html
+│   │   ├── navigation.css
+│   │   └── navigation.js
+│   │
+│   ├── footer/
+│   │   ├── footer.html
+│   │   ├── footer.css
+│   │   └── footer.js
+│   │
+│   ├── cards/
+│   │   ├── cards.css
+│   │   └── cards.js
+│   │
+│   ├── buttons/
+│   │   ├── buttons.css
+│   │   └── buttons.js
+│   │
+│   ├── modals/
+│   │   ├── modals.css
+│   │   └── modals.js
+│   │
+│   ├── code-blocks/
+│   │   ├── code-blocks.css
+│   │   └── code-blocks.js
+│   │
+│   ├── breadcrumbs/
+│   │   ├── breadcrumbs.css
+│   │   └── breadcrumbs.js
+│   │
+│   └── interactive-examples/
+│       ├── interactive-examples.css
+│       └── interactive-examples.js
+│
+├── css/
+│   ├── main.css
+│   ├── reset.css
+│   ├── variables.css
+│   ├── typography.css
+│   ├── layout.css
+│   ├── utilities.css
+│   ├── responsive.css
+│   │
+│   ├── pages/
+│   │   ├── home.css
+│   │   ├── fundamentals.css
+│   │   ├── layout.css
+│   │   ├── responsive.css
+│   │   ├── ux.css
+│   │   ├── accessibility.css
+│   │   ├── animation.css
+│   │   ├── performance.css
+│   │   ├── media.css
+│   │   ├── content.css
+│   │   ├── branding.css
+│   │   ├── components.css
+│   │   ├── seo.css
+│   │   ├── conversion.css
+│   │   ├── security.css
+│   │   ├── compatibility.css
+│   │   ├── advanced.css
+│   │   ├── workflow.css
+│   │   ├── checklist.css
+│   │   └── resources.css
+│   │
+│   └── themes/
+│       ├── light.css
+│       └── dark.css
+│
+├── js/
+│   ├── main.js
+│   ├── navigation.js
+│   ├── theme.js
+│   ├── search.js
+│   ├── mobile-menu.js
+│   ├── scroll-progress.js
+│   ├── code-copy.js
+│   ├── accessibility.js
+│   ├── checklist.js
+│   ├── animations.js
+│   ├── storage.js
+│   ├── lazy-loading.js
+│   │
+│   ├── laboratories/
+│   │   ├── typography-lab.js
+│   │   ├── color-lab.js
+│   │   ├── spacing-lab.js
+│   │   ├── responsive-lab.js
+│   │   ├── component-lab.js
+│   │   ├── animation-lab.js
+│   │   └── accessibility-lab.js
+│   │
+│   ├── three/
+│   │   ├── scene-manager.js
+│   │   ├── hero-scene.js
+│   │   └── demonstrations.js
+│   │
+│   └── utils/
+│       ├── dom.js
+│       ├── helpers.js
+│       ├── validators.js
+│       └── performance.js
+│
+├── assets/
+│   ├── images/
+│   │   ├── hero/
+│   │   ├── illustrations/
+│   │   ├── examples/
+│   │   ├── diagrams/
+│   │   └── backgrounds/
+│   │
+│   ├── icons/
+│   ├── logos/
+│   ├── fonts/
+│   ├── videos/
+│   └── 3d/
+│
+├── data/
+│   ├── navigation.js
+│   ├── design-principles.js
+│   ├── resources.js
+│   └── components.js
+│
+├── docs/
+│   ├── PROJECT-OVERVIEW.md
+│   ├── DESIGN-SYSTEM.md
+│   ├── ARCHITECTURE.md
+│   ├── DEVELOPMENT-ROADMAP.md
+│   └── TESTING-CHECKLIST.md
+│
+└── README.md
+```
+
+This structure is a starting architecture. You may improve it where there is a clear technical reason.
+
+Important: Native HTML does not have a built-in include system. If you need reusable navigation or footer markup across multiple HTML pages, implement a lightweight, reliable JavaScript component-loading approach or use a build-free alternative. Ensure that essential content remains accessible and that local development and deployment work correctly.
+
+Do not create empty files merely to match the structure. Every file must have a defined purpose.
+
+## 16. DEVELOPMENT ROADMAP
+
+Develop the project in clearly defined phases.
+
+Do not attempt to build all 20 pages simultaneously.
+
+Quality, consistency, and correctness are more important than speed.
+
+### PHASE 1 — PROJECT FOUNDATION
+
+- Establish the project.
+- Create the directory structure.
+- Configure the HTML foundation.
+- Establish CSS architecture.
+- Establish JavaScript module architecture.
+- Define coding conventions.
+- Configure local development.
+- Create the initial documentation.
+- Verify that everything works.
+
+Deliverable: A clean, functional project foundation.
+
+### PHASE 2 — PREMIUM DESIGN FOUNDATION
+
+This is an extremely important phase.
+
+Develop:
+
+- Brand direction.
+- Color system.
+- Typography system.
+- Spacing system.
+- Grid system.
+- Container system.
+- Responsive breakpoints.
+- Button system.
+- Card system.
+- Form styles.
+- Navigation.
+- Footer.
+- Basic interaction states.
+- Light and dark theme foundations.
+
+Focus on making the overall visual identity exceptional before expanding into all the educational content.
+
+Deliverable: A polished and reusable design system.
+
+### PHASE 3 — HOMEPAGE
+
+Build the complete homepage.
+
+Focus on:
+- Hero composition.
+- Navigation.
+- Visual storytelling.
+- Featured principles.
+- Good versus bad design demonstrations.
+- Featured educational sections.
+- Footer.
+
+Deliverable: A fully implemented, responsive, professional homepage.
+
+### PHASE 4 — SHARED COMPONENTS
+
+Build and test reusable components.
+
+Ensure consistent functionality across the entire project.
+
+Deliverable: A reusable component library.
+
+### PHASE 5 — CORE EDUCATIONAL PAGES
+
+Build:
+- Fundamentals.
+- Layout and composition.
+- Responsive design.
+- UX.
+- Accessibility.
+- Animation.
+- Performance.
+
+Each page must contain actual demonstrations and educational explanations.
+
+### PHASE 6 — REMAINING EDUCATIONAL PAGES
+
+Build:
+- Media.
+- Content design.
+- Branding.
+- Component library.
+- SEO.
+- Conversion.
+- Security.
+- Browser compatibility.
+- Advanced design.
+- Workflow.
+- Checklist.
+- Resources.
+
+### PHASE 7 — INTERACTIVE DESIGN LABORATORIES
+
+Implement all the interactive learning tools.
+
+Test every control and make sure the demonstrations respond correctly.
+
+### PHASE 8 — ADVANCED VISUAL EXPERIENCE
+
+Introduce selected GSAP and Three.js experiences.
+
+Prioritize elegance, smoothness, and performance.
+
+Do not sacrifice usability for visual effects.
+
+### PHASE 9 — RESPONSIVENESS AND ACCESSIBILITY
+
+Test and refine all pages.
+
+Ensure accessibility and responsive behavior.
+
+### PHASE 10 — PERFORMANCE, SEO AND SECURITY
+
+Optimize the entire website.
+
+Validate all technical requirements.
+
+### PHASE 11 — COMPLETE QUALITY ASSURANCE
+
+Test:
+- Every page.
+- Every navigation link.
+- Every button.
+- Every interactive component.
+- Every demonstration.
+- Every responsive breakpoint.
+- Every form.
+- Every animation.
+- Every theme.
+- Every external resource link.
+
+Fix all critical issues.
+
+### PHASE 12 — FINAL POLISH AND DEPLOYMENT
+
+- Refine the visual experience.
+- Check consistency.
+- Optimize assets.
+- Complete documentation.
+- Prepare GitHub repository.
+- Prepare deployment.
+- Write a professional README.
+- Include project screenshots.
+- Explain the technology stack.
+- Document major features.
+- Document limitations and testing results.
+
+Deliverable: A complete, polished, production-ready static website.
+
+## 17. DEVELOPMENT RULES
+
+These rules must be followed throughout development.
+
+1. Work phase by phase.
+2. Do not skip phases.
+3. Do not move to the next phase without presenting the current phase's completed work and asking me for approval.
+4. Never pretend a feature is complete if it has not been implemented and tested.
+5. Do not provide placeholder functionality for important features.
+6. Avoid unnecessary code duplication.
+7. Maintain clean and readable code.
+8. Use meaningful file and variable names.
+9. Use semantic HTML.
+10. Follow accessibility standards.
+11. Avoid unnecessary dependencies.
+12. Keep the project responsive.
+13. Test every major implementation.
+14. Fix errors before proceeding.
+15. Maintain project documentation.
+16. Explain where new files belong.
+17. When modifying existing files, provide the complete updated contents where appropriate.
+18. Never silently remove previously working functionality.
+19. Keep the visual identity consistent across every page.
+20. Make independent technical decisions when they improve the overall project, but explain significant architectural or design changes before implementing them.
+
+Because I am working with AI assistance and may need to paste code into VS Code manually, always specify:
+- The exact file path.
+- Whether the file is new or existing.
+- The complete code to paste.
+- Any installation or configuration steps.
+- How to run the project.
+- How to test the implementation.
+
+After each phase, provide:
+- What was implemented.
+- Files created or modified.
+- Tests performed.
+- Issues discovered.
+- Issues fixed.
+- Remaining limitations.
+- Confirmation that the phase is ready for review.
+
+Then STOP and wait for my approval.
+
+## 18. CODE QUALITY EXPECTATIONS
+
+Write code as an experienced professional frontend engineer would.
+
+HTML:
+- Semantic.
+- Accessible.
+- Valid.
+- Well structured.
+- SEO-friendly.
+
+CSS:
+- Modular.
+- Responsive.
+- Consistent.
+- Maintainable.
+- Well organized.
+- Token-driven.
+
+JavaScript:
+- Modern ES modules.
+- Readable.
+- Modular.
+- Efficient.
+- Properly handled errors.
+- No unnecessary global variables.
+- No unnecessary event listeners.
+- No unsafe DOM injection.
+
+Do not write everything in one massive HTML file or one enormous JavaScript file.
+
+Avoid overengineering and unnecessary abstractions.
+
+## 19. FINAL ACCEPTANCE CRITERIA
+
+The project is only considered complete when:
+
+- All planned pages exist.
+- All major principles are explained.
+- All major principles have practical demonstrations.
+- The interactive laboratories work.
+- Navigation works.
+- All important controls work.
+- The design system is consistent.
+- The website is responsive.
+- Accessibility requirements have been tested.
+- Performance has been measured.
+- SEO foundations are implemented.
+- No critical console errors remain.
+- There are no broken internal links.
+- The website works across major browsers.
+- The project has professional documentation.
+- The GitHub repository is presentable.
+- The deployment works correctly.
+
+## 20. YOUR FIRST TASK
+
+Do not start coding the entire website immediately.
+
+Start by studying this complete specification.
+
+Then:
+
+1. Evaluate the proposed architecture.
+2. Identify any technical problems or improvements.
+3. Confirm the recommended single-site, multi-page approach.
+4. Propose a refined visual identity.
+5. Review the proposed folder structure.
+6. Present a detailed Phase 1 implementation plan.
+7. Identify any technical decisions that need to be finalized.
+8. Wait for my approval before starting implementation.
+
+You have permission to make professional decisions that improve the quality, usability, originality, architecture, performance, and maintainability of the overall project.
+
+However, do not unnecessarily complicate the project.
+
+The ultimate objective is to build an exceptionally attractive, sophisticated, educational, technically impressive, stable, accessible, responsive, and genuinely useful website using pure HTML, CSS, and JavaScript.
+
+**FINAL PHILOSOPHY:**
+
+We are not building a website that merely talks about excellent web design.
+
+We are building a website that proves what excellent web design looks like, explains why it works, demonstrates how to implement it, and allows visitors to experience the principles themselves.
+
+Every detail must feel intentional.
+
+Every interaction must have a purpose.
+
+Every section must teach something valuable.
+
+Every page must meet professional standards.
+
+The result should be something I can proudly showcase to clients, developers, designers, and the global web development community.

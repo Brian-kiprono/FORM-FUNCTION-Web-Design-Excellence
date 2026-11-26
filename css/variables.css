@@ -1,0 +1,130 @@
+/* ==========================================================================
+   FORM / FUNCTION — Design Tokens & Theme System
+   Strict 60-30-10 color distribution · Intentional geometry · Dual themes
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-md: 1.125rem;     /* 18px */
+  --text-lg: clamp(1.25rem, 1.5vw, 1.5rem);
+  --text-xl: clamp(1.5rem, 2.2vw, 2rem);
+  --text-2xl: clamp(1.875rem, 3vw, 2.625rem);
+  --text-hero: clamp(2.5rem, 4.8vw, 4.25rem);
+
+  /* Spacing Scale (8px baseline + editorial steps) */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.5rem;    /* 24px */
+  --space-6: 2rem;      /* 32px */
+  --space-7: 3rem;      /* 48px */
+  --space-8: 4.5rem;    /* 72px */
+  --space-9: 6.5rem;    /* 104px */
+
+  /* Layout & Measure */
+  --container-max: 1260px;
+  --container-narrow: 760px;
+  --measure-prose: 68ch;
+  --header-height: 68px;
+
+  /* Intentional Radius System (never generic bubbly pills) */
+  --radius-none: 0px;
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Motion & Easing */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-standard: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --duration-slow: 420ms;
+
+  /* Z-Index Scale */
+  --z-base: 1;
+  --z-sticky: 40;
+  --z-header: 60;
+  --z-drawer: 80;
+  --z-modal: 100;
+  --z-toast: 120;
+
+  /* Light Theme (Default — Archival Alabaster & Ink) */
+  --bg-canvas: #F8F6F1;        /* 60% dominant warm neutral */
+  --bg-surface: #FFFFFF;       /* 30% elevated reading card */
+  --bg-subtle: #EFECE4;        /* recessed architectural surface */
+  --bg-code: #141517;          /* dark ink surface for code specimens */
+
+  --text-primary: #141413;     /* high-contrast charcoal ink (16.8:1 on canvas) */
+  --text-secondary: #484640;   /* readable editorial body secondary */
+  --text-muted: #6C6961;       /* AA-compliant metadata (5.1:1 on canvas) */
+  --text-inverse: #F8F6F1;
+
+  --border-hairline: rgba(20, 20, 19, 0.10);
+  --border-strong: rgba(20, 20, 19, 0.22);
+
+  /* 10% Accent Budget */
+  --accent-primary: #B4431E;       /* architectural vermilion */
+  --accent-primary-hover: #963616;
+  --accent-primary-soft: rgba(180, 67, 30, 0.08);
+  --accent-secondary: #1D4E89;     /* deep blueprint cobalt */
+  --accent-secondary-soft: rgba(29, 78, 137, 0.08);
+
+  /* Semantic Dual-Coded Tokens */
+  --status-success: #166534;
+  --status-success-bg: rgba(22, 101, 52, 0.08);
+  --status-warning: #A16207;
+  --status-warning-bg: rgba(161, 98, 7, 0.09);
+  --status-error: #B91C1C;
+  --status-error-bg: rgba(185, 28, 28, 0.08);
+  --status-info: #1D4ED8;
+  --status-info-bg: rgba(29, 78, 216, 0.08);
+
+  /* Single-Elevation Shadow */
+  --shadow-subtle: 0 1px 2px rgba(20, 20, 19, 0.04), 0 8px 24px rgba(20, 20, 19, 0.04);
+  --shadow-modal: 0 24px 64px rgba(10, 10, 10, 0.18);
+  --focus-ring: 0 0 0 3px rgba(180, 67, 30, 0.35);
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #0E0F11;        /* 60% deep studio charcoal */
+  --bg-surface: #16181C;       /* 30% elevated structural panel */
+  --bg-subtle: #1F2227;        /* recessed control block */
+  --bg-code: #090A0B;
+
+  --text-primary: #F2EFE9;     /* warm off-white ink */
+  --text-secondary: #C2BEB4;   /* calibrated dark-mode body prose */
+  --text-muted: #938F86;       /* AA-compliant on #0E0F11 and #16181C */
+  --text-inverse: #141413;
+
+  --border-hairline: rgba(242, 239, 233, 0.10);
+  --border-strong: rgba(242, 239, 233, 0.24);
+
+  --accent-primary: #E06338;       /* luminous vermilion calibrated for dark */
+  --accent-primary-hover: #EE7950;
+  --accent-primary-soft: rgba(224, 99, 56, 0.14);
+  --accent-secondary: #60A5FA;
+  --accent-secondary-soft: rgba(96, 165, 250, 0.14);
+
+  --status-success: #4ADE80;
+  --status-success-bg: rgba(74, 222, 128, 0.12);
+  --status-warning: #FACC15;
+  --status-warning-bg: rgba(250, 204, 21, 0.12);
+  --status-error: #F87171;
+  --status-error-bg: rgba(248, 113, 113, 0.12);
+  --status-info: #60A5FA;
+  --status-info-bg: rgba(96, 165, 250, 0.12);
+
+  --shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.25), 0 10px 28px rgba(0, 0, 0, 0.25);
+  --shadow-modal: 0 24px 64px rgba(0, 0, 0, 0.55);
+  --focus-ring: 0 0 0 3px rgba(224, 99, 56, 0.45);
+}

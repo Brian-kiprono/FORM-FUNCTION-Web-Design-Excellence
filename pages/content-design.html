@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>09. Content Design &amp; Copywriting | FORM / FUNCTION</title>
+    <meta name="description" content="Content hierarchy, decisive headlines, scannability, paragraph rhythm, and before-and-after copywriting demonstrations." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="content-design">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Chapter 09 · Craft &amp; Systems</span>
+            <h1>Content Design &amp; Copywriting</h1>
+            <p class="lead">
+              Visitors scan before they read. Clear headlines, front-loaded sentences, and specific action labels often improve usability more than any visual redesign.
+            </p>
+          </div>
+          <div class="grid-3">
+            <article class="card stack-sm"><h3>Front-Load Value</h3><p class="field-hint">State who the product is for and what it accomplishes in the first eight words.</p></article>
+            <article class="card stack-sm"><h3>Scannable Rhythm</h3><p class="field-hint">Keep paragraphs to 2–4 lines, use meaningful subheadings, and avoid walls of unbroken prose.</p></article>
+            <article class="card stack-sm"><h3>Explicit Button Verbs</h3><p class="field-hint">Write “Export Audit PDF” or “Schedule Review” rather than vague labels like “Submit” or “Learn More”.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tinted" data-reveal>
+        <div class="container">
+          <div class="demo-frame" data-demo-widget>
+            <div class="demo-toolbar">
+              <div class="segmented" role="group">
+                <button type="button" class="segmented-btn" data-quality-mode="good" data-note="Specific outcome headline, concise scannable body, and verb-driven CTA tell visitors exactly what happens next." aria-pressed="true">Good Copy</button>
+                <button type="button" class="segmented-btn" data-quality-mode="poor" data-note="Hollow buzzwords, long dense prose, and generic 'Click Here' CTA force visitors to guess what the service does." aria-pressed="false">Poor Copy</button>
+              </div>
+              <div class="cluster">
+                <div class="segmented" role="tablist">
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="preview" aria-selected="true">Live Preview</button>
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="html" aria-selected="false">HTML</button>
+                </div>
+                <button type="button" class="btn btn-sm btn-secondary" data-copy-code>Copy Code</button>
+              </div>
+            </div>
+            <div class="demo-stage" data-demo-pane="preview">
+              <div data-specimen="good" class="card stack-md" style="max-width:620px;margin-inline:auto;">
+                <span class="state-tag state-tag-good">GOOD PRACTICE · CLEAR VALUE</span>
+                <h3 class="h2">Cut monthly cloud waste without rewriting infrastructure.</h3>
+                <p class="prose">Connect read-only billing metrics in three minutes to identify idle staging clusters and oversized storage volumes.</p>
+                <div><button type="button" class="btn btn-primary" data-trigger-toast="Clear action expectation.">Run Read-Only Cost Audit</button></div>
+              </div>
+              <div data-specimen="poor" hidden class="card stack-sm" style="max-width:620px;margin-inline:auto;">
+                <span class="state-tag state-tag-poor">POOR PRACTICE · VAGUE BUZZWORDS</span>
+                <h3>Next-Generation Synergy for Modern Cloud Paradigm</h3>
+                <p class="field-hint">Our innovative holistic platform empowers visionary teams to seamlessly unlock unprecedented digital transformation across multi-dimensional enterprise ecosystems today and tomorrow.</p>
+                <div><button type="button" class="btn btn-secondary" data-trigger-toast="Unclear button expectation.">Click Here</button></div>
+              </div>
+            </div>
+            <pre class="code-panel" data-demo-pane="html" hidden><code>&lt;section class="value-prop"&gt;
+  &lt;h2&gt;Cut monthly cloud waste without rewriting infrastructure.&lt;/h2&gt;
+  &lt;p&gt;Connect read-only billing metrics in three minutes to spot idle clusters.&lt;/p&gt;
+  &lt;button type="button"&gt;Run Read-Only Cost Audit&lt;/button&gt;
+&lt;/section&gt;</code></pre>
+            <div class="demo-explanation">
+              <strong style="font-size:0.875rem;">Editorial Principle</strong>
+              <p class="field-hint" data-specimen-note>Specific outcome headline, concise scannable body, and verb-driven CTA tell visitors exactly what happens next.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="lesson-pager-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

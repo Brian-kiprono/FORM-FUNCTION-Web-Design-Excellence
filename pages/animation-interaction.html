@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>06. Animation &amp; Interaction Design | FORM / FUNCTION</title>
+    <meta name="description" content="Micro-interactions, easing curves, compositor-only animation, GSAP restraint, and prefers-reduced-motion support." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="animation-interaction">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Chapter 06 · Craft &amp; Systems</span>
+            <h1>Animation &amp; Interaction Design</h1>
+            <p class="lead">
+              Motion must clarify spatial relationships and confirm user intent—never delay access to content or trigger vestibular discomfort.
+            </p>
+          </div>
+          <div class="grid-3">
+            <article class="card stack-sm"><h3>100–200ms Micro-Interactions</h3><p class="field-hint">Button presses, tab switches, and hover cues should settle quickly using decelerating curves.</p></article>
+            <article class="card stack-sm"><h3>Compositor-Only Properties</h3><p class="field-hint">Animate only transform and opacity so the browser avoids expensive layout recalculations.</p></article>
+            <article class="card stack-sm"><h3>Reduced-Motion Parity</h3><p class="field-hint">Honor prefers-reduced-motion by replacing travel animations with instant or gentle opacity transitions.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Animation & Easing Lab -->
+      <section class="section section-tinted" id="animation-lab" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Laboratory F</span>
+            <h2>Easing &amp; Reduced-Motion Lab</h2>
+            <p class="lead">Compare natural exponential deceleration (<code>cubic-bezier(0.16, 1, 0.3, 1)</code>) against robotic linear motion.</p>
+          </div>
+          <div class="lab-shell">
+            <div class="lab-controls">
+              <div class="field">
+                <div class="lab-slider-head"><label for="motion-duration">Duration</label><span class="mono" id="motion-duration-val">420ms</span></div>
+                <input id="motion-duration" class="range-input" type="range" min="120" max="1200" step="20" value="420" />
+              </div>
+              <label style="display:flex;align-items:center;gap:0.6rem;font-size:0.875rem;cursor:pointer;">
+                <input id="motion-reduced-toggle" type="checkbox" style="width:18px;height:18px;accent-color:var(--accent-primary);" />
+                <span>Simulate prefers-reduced-motion</span>
+              </label>
+              <div class="cluster">
+                <button id="motion-play-btn" type="button" class="btn btn-primary btn-sm">Animate</button>
+                <button id="motion-reset-btn" type="button" class="btn btn-secondary btn-sm">Reset</button>
+              </div>
+            </div>
+            <div class="lab-preview">
+              <div class="stack-sm">
+                <span class="field-hint">Natural Out-Expo Easing (cubic-bezier(0.16, 1, 0.3, 1))</span>
+                <div id="motion-track" class="motion-track">
+                  <div id="motion-puck-out" class="motion-puck"></div>
+                </div>
+              </div>
+              <div class="stack-sm">
+                <span class="field-hint">Mechanical Linear Timing (linear)</span>
+                <div class="motion-track">
+                  <div id="motion-puck-linear" class="motion-puck" style="background:var(--text-secondary);"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Source Code Demo -->
+      <section class="section" data-reveal>
+        <div class="container">
+          <div class="demo-frame" data-demo-widget>
+            <div class="demo-toolbar">
+              <strong style="font-size:0.875rem;">Compositor-Safe Hover &amp; Reduced Motion CSS</strong>
+              <div class="cluster">
+                <div class="segmented" role="tablist">
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="css" aria-selected="true">CSS</button>
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="js" aria-selected="false">JavaScript (GSAP)</button>
+                </div>
+                <button type="button" class="btn btn-sm btn-secondary" data-copy-code>Copy Code</button>
+              </div>
+            </div>
+            <pre class="code-panel" data-demo-pane="css"><code>.interactive-card {
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.interactive-card:hover {
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .interactive-card {
+    transition: none;
+  }
+}</code></pre>
+            <pre class="code-panel" data-demo-pane="js" hidden><code>const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!reduced) {
+  gsap.from('[data-reveal]', {
+    opacity: 0,
+    y: 18,
+    duration: 0.65,
+    ease: 'power3.out',
+    scrollTrigger: { trigger: '[data-reveal]', start: 'top 88%', once: true }
+  });
+}</code></pre>
+            <div class="demo-explanation">
+              <strong style="font-size:0.875rem;">Implementation Note</strong>
+              <p class="field-hint">Never animate width, height, top, left, or margin during scroll or hover—those properties force layout reflow every frame.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="lesson-pager-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>16. Advanced &amp; Creative Web Design | FORM / FUNCTION</title>
+    <meta name="description" content="Vanilla Three.js 3D spatial viewports, studio lighting controls, magnetic interactions, asymmetric bento compositions, and graceful WebGL fallbacks." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="advanced-design">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Chapter 16 · Practice &amp; Audit · Three.js &amp; Spatial UI</span>
+            <h1>Advanced &amp; Creative Web Design</h1>
+            <p class="lead">
+              Expressive 3D graphics, magnetic tactile interactions, and asymmetrical bento layouts do not require heavy frontend frameworks—pure Three.js, CSS Grid, and ES modules deliver crisp performance with zero runtime overhead.
+            </p>
+          </div>
+
+          <!-- Interactive Three.js Spatial Studio -->
+          <div class="lab-shell">
+            <div class="lab-controls">
+              <div class="field">
+                <label class="field-label" for="spatial-form-select">3D Geometry Study</label>
+                <select id="spatial-form-select" class="select">
+                  <option value="knot">Continuous Torus Knot</option>
+                  <option value="icosahedron">Faceted Icosahedron</option>
+                  <option value="layers">Spatial Z-Depth Planes</option>
+                </select>
+              </div>
+              <div class="field">
+                <div class="lab-slider-head"><label for="spatial-roughness">Surface Roughness</label><span class="mono" id="spatial-roughness-val">0.35</span></div>
+                <input id="spatial-roughness" class="range-input" type="range" min="0.05" max="0.95" step="0.05" value="0.35" />
+              </div>
+              <div class="field">
+                <div class="lab-slider-head"><label for="spatial-light-angle">Key Light Azimuth</label><span class="mono" id="spatial-light-val">45deg</span></div>
+                <input id="spatial-light-angle" class="range-input" type="range" min="0" max="360" step="5" value="45" />
+              </div>
+              <label style="display:flex;align-items:center;gap:0.6rem;font-size:0.875rem;cursor:pointer;">
+                <input id="spatial-wireframe" type="checkbox" style="width:18px;height:18px;accent-color:var(--accent-primary);" />
+                <span>Wireframe Topology Mode</span>
+              </label>
+              <p class="field-hint">Drag directly inside the 3D stage to orbit and inspect specular highlights.</p>
+            </div>
+
+            <div class="spatial-stage" id="spatial-lab-container">
+              <canvas id="spatial-lab-canvas" class="hero-canvas" aria-label="Interactive Three.js spatial geometry and lighting studio"></canvas>
+              <div id="spatial-lab-fallback" hidden style="position:absolute;inset:0;display:grid;place-items:center;padding:2rem;color:#F4F2EC;text-align:center;">
+                <p>WebGL unavailable—fallback container active.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Magnetic Interaction & Gallery Sculpture -->
+      <section class="section section-tinted" data-reveal>
+        <div class="container">
+          <div class="grid-2" style="align-items:center;">
+            <div class="stack-md">
+              <span class="kicker">Tactile Micro-Interaction</span>
+              <h2>Restrained Magnetic Pull</h2>
+              <p class="prose">
+                Subtle pointer attraction along compositor-only <code>translate3d</code> coordinates lends physical weight to key actions without hijacking the user's cursor. Move your pointer across the button below—when <code>prefers-reduced-motion</code> is enabled, the offset automatically disables.
+              </p>
+              <div>
+                <button id="magnetic-demo-btn" type="button" class="magnetic-btn" data-trigger-toast="Magnetic interaction verified.">Inspect Spatial Craft</button>
+              </div>
+            </div>
+            <figure class="stack-sm">
+              <div class="media-frame aspect-16-9">
+                <picture>
+                  <source srcset="/src/assets/images/spatial_craft_sculpture_1795692704231.webp" type="image/webp" />
+                  <img src="/src/assets/images/spatial_craft_sculpture_1795692704231.jpg" alt="Contemporary architectural bronze and basalt sculpture" width="1280" height="720" loading="lazy" decoding="async" />
+                </picture>
+              </div>
+              <figcaption class="figure-caption">Three-point lighting separates brushed metal planes from shadow surfaces.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Vanilla Three.js Source Code Inspector -->
+      <section class="section" data-reveal>
+        <div class="container">
+          <div class="demo-frame" data-demo-widget>
+            <div class="demo-toolbar">
+              <strong style="font-size:0.875rem;">React-Free Three.js Studio Setup &amp; Resource Disposal</strong>
+              <div class="cluster">
+                <div class="segmented" role="tablist">
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="js" aria-selected="true">JavaScript</button>
+                </div>
+                <button type="button" class="btn btn-sm btn-secondary" data-copy-code>Copy Code</button>
+              </div>
+            </div>
+            <pre class="code-panel" data-demo-pane="js"><code>import * as THREE from 'three';
+
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+
+const scene = new THREE.Scene();
+const keyLight = new THREE.DirectionalLight(0xfff1e6, 2.2);
+keyLight.position.set(5, 7, 4);
+const rimLight = new THREE.DirectionalLight(0xe06338, 1.4);
+rimLight.position.set(-5, 3, -4);
+scene.add(new THREE.AmbientLight(0xdbeafe, 0.45), keyLight, rimLight);
+
+// Always dispose geometries, materials, and renderer on unload
+window.addEventListener('beforeunload', () => {
+  geometry.dispose();
+  material.dispose();
+  renderer.dispose();
+});</code></pre>
+            <div class="demo-explanation">
+              <strong style="font-size:0.875rem;">Performance &amp; Reliability Rule</strong>
+              <p class="field-hint">Cap devicePixelRatio at 2, attach webglcontextlost handlers, provide a static fallback, and dispose GPU buffers cleanly.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="lesson-pager-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

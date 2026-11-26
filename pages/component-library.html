@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>11. UI Component Design System | FORM / FUNCTION</title>
+    <meta name="description" content="Complete interactive component specimen library: buttons, form inputs, accessible modals, ARIA tabs, accordions, toasts, tables, and semantic states." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="component-library">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Chapter 11 · Craft &amp; Systems · Laboratory E</span>
+            <h1>UI Component Design System</h1>
+            <p class="lead">
+              Every reusable primitive below is built in pure HTML, CSS, and vanilla JavaScript—demonstrating interactive states, keyboard accessibility, and consistent token geometry.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <!-- Buttons & States -->
+            <article class="card stack-md">
+              <h3>01. Buttons &amp; Execution States</h3>
+              <div class="cluster">
+                <button type="button" class="btn btn-primary" data-trigger-toast="Primary action executed.">Primary</button>
+                <button type="button" class="btn btn-secondary" data-trigger-toast="Secondary action executed.">Secondary</button>
+                <button type="button" class="btn btn-ghost" data-trigger-toast="Ghost action executed.">Ghost</button>
+                <button type="button" class="btn btn-primary" disabled>Disabled</button>
+                <button id="demo-loading-btn" type="button" class="btn btn-secondary">Test Loading State</button>
+              </div>
+              <p class="field-hint">Notice horizontal padding (~2x vertical) and 40px+ minimum height for reliable touch interaction.</p>
+            </article>
+
+            <!-- Dialog & Toast Triggers -->
+            <article class="card stack-md">
+              <h3>02. Accessible Dialogs &amp; Toasts</h3>
+              <div class="cluster">
+                <button id="ff-open-demo-modal" type="button" class="btn btn-primary">Open Accessible Modal</button>
+                <button type="button" class="btn btn-secondary" data-trigger-toast="Preferences saved cleanly via ARIA live region.">Trigger Toast</button>
+              </div>
+              <p class="field-hint">The modal moves focus inside on open, closes on Escape or backdrop click, and restores focus to its trigger.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tabs & Accordion Showcase -->
+      <section class="section section-tinted" data-reveal>
+        <div class="container">
+          <div class="grid-2">
+            <!-- Accessible Tabs -->
+            <article class="card stack-md" data-tabs>
+              <h3>03. Keyboard-Navigable Tabs</h3>
+              <div class="segmented" role="tablist" aria-label="Component principles">
+                <button type="button" role="tab" id="tab-tokens" aria-controls="panel-tokens" aria-selected="true" class="segmented-btn">Design Tokens</button>
+                <button type="button" role="tab" id="tab-states" aria-controls="panel-states" aria-selected="false" class="segmented-btn">State Coverage</button>
+                <button type="button" role="tab" id="tab-a11y" aria-controls="panel-a11y" aria-selected="false" class="segmented-btn">Keyboard Rules</button>
+              </div>
+              <div id="panel-tokens" role="tabpanel" aria-labelledby="tab-tokens" class="prose">
+                <p>Bind surfaces, borders, radii, and transitions to CSS custom properties so themes and brand updates propagate everywhere consistently.</p>
+              </div>
+              <div id="panel-states" role="tabpanel" aria-labelledby="tab-states" class="prose" hidden>
+                <p>Every interactive component requires explicit visual styling for default, hover, focus-visible, active, disabled, loading, empty, and error states.</p>
+              </div>
+              <div id="panel-a11y" role="tabpanel" aria-labelledby="tab-a11y" class="prose" hidden>
+                <p>Use Left and Right Arrow keys while focused on these tabs—the roving selection and ARIA panel visibility stay synchronized automatically.</p>
+              </div>
+            </article>
+
+            <!-- Accessible Accordion -->
+            <article class="card stack-sm">
+              <h3>04. Disclosure Accordion</h3>
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" data-accordion-trigger aria-expanded="true" aria-controls="acc-1">
+                  <span>Why use native &lt;button&gt; for accordion headers?</span>
+                  <span class="mono">+/-</span>
+                </button>
+                <div id="acc-1" class="accordion-panel">Native buttons expose pressed/expanded semantics, receive keyboard focus automatically, and trigger on both Enter and Space.</div>
+              </div>
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" data-accordion-trigger aria-expanded="false" aria-controls="acc-2">
+                  <span>When should cards avoid nested borders?</span>
+                  <span class="mono">+/-</span>
+                </button>
+                <div id="acc-2" class="accordion-panel" hidden>Separate grouped items inside a card using whitespace and subtle hairline dividers instead of boxes inside boxes.</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Forms, Tables & Feedback States -->
+      <section class="section" data-reveal>
+        <div class="container stack-lg">
+          <div class="grid-3">
+            <div class="card stack-sm">
+              <span class="state-tag state-tag-good">SUCCESS STATE</span>
+              <h4>Publish Verified</h4>
+              <p class="field-hint">Explicit status text paired with semantic green ensures color-blind clarity.</p>
+            </div>
+            <div class="card stack-sm">
+              <span class="state-tag state-tag-warn">EMPTY STATE</span>
+              <h4>No Saved Audits Yet</h4>
+              <p class="field-hint">Explain why a list is empty and offer a clear primary action to populate it.</p>
+            </div>
+            <div class="card stack-sm">
+              <span class="state-tag state-tag-poor">ERROR STATE</span>
+              <h4>Connection Timed Out</h4>
+              <p class="field-hint">State the cause clearly and provide a single-click retry control.</p>
+            </div>
+          </div>
+
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Token</th><th>Value (Light)</th><th>Value (Dark)</th><th>Usage</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="mono">--bg-canvas</td><td class="mono">#F8F6F1</td><td class="mono">#0E0F11</td><td>60% dominant background</td></tr>
+                <tr><td class="mono">--bg-surface</td><td class="mono">#FFFFFF</td><td class="mono">#16181C</td><td>30% elevated card canvas</td></tr>
+                <tr><td class="mono">--accent-primary</td><td class="mono">#B4431E</td><td class="mono">#E06338</td><td>10% primary actions &amp; focus</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Accessible Modal Specimen -->
+      <div id="ff-demo-modal" class="search-modal" hidden role="dialog" aria-modal="true" aria-labelledby="demo-modal-title">
+        <div class="search-dialog" style="padding:1.75rem;display:grid;gap:1rem;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <h2 id="demo-modal-title" class="h3">Accessible Modal Dialog</h2>
+            <button type="button" class="btn btn-ghost btn-sm" data-close-demo-modal>Close</button>
+          </div>
+          <p class="prose">
+            This dialog uses <code>role="dialog"</code>, <code>aria-modal="true"</code>, Escape-key dismissal, and returns keyboard focus to the trigger button upon closing.
+          </p>
+          <div class="cluster" style="justify-content:flex-end;">
+            <button type="button" class="btn btn-secondary" data-close-demo-modal>Cancel</button>
+            <button type="button" class="btn btn-primary" data-close-demo-modal data-trigger-toast="Dialog confirmed.">Confirm Action</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="lesson-pager-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

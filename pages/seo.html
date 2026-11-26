@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>12. SEO &amp; Content Discoverability | FORM / FUNCTION</title>
+    <meta name="description" content="Technical SEO, semantic HTML hierarchy, metadata, canonical URLs, XML sitemaps, and JSON-LD structured data." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="seo">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Chapter 12 · Engineering &amp; Trust</span>
+            <h1>SEO &amp; Content Discoverability</h1>
+            <p class="lead">
+              Clean semantic HTML and accurate page metadata serve search crawlers and human readers alike—ensuring your primary content is immediately indexable without client-side rendering traps.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card stack-sm"><h3>Unique Titles &amp; Descriptions</h3><p class="field-hint">Every page deserves a distinct &lt;title&gt; (~50-60 chars) and factual &lt;meta name="description"&gt; (~140-155 chars).</p></article>
+            <article class="card stack-sm"><h3>Logical Heading Tree</h3><p class="field-hint">Use one clear &lt;h1&gt; per page followed by sequential &lt;h2&gt; and &lt;h3&gt; landmarks without skipping levels.</p></article>
+            <article class="card stack-sm"><h3>Canonical &amp; Sitemaps</h3><p class="field-hint">Declare canonical URLs to consolidate duplicate paths and ship /sitemap.xml alongside /robots.txt.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tinted" data-reveal>
+        <div class="container">
+          <div class="demo-frame" data-demo-widget>
+            <div class="demo-toolbar">
+              <strong style="font-size:0.875rem;">Production Metadata &amp; JSON-LD Specimen</strong>
+              <div class="cluster">
+                <div class="segmented" role="tablist">
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="html" aria-selected="true">HTML Head &amp; JSON-LD</button>
+                </div>
+                <button type="button" class="btn btn-sm btn-secondary" data-copy-code>Copy Code</button>
+              </div>
+            </div>
+            <pre class="code-panel" data-demo-pane="html"><code>&lt;title&gt;Accessibility (WCAG 2.2 AA) | FORM / FUNCTION&lt;/title&gt;
+&lt;meta name="description" content="Practical guide to WCAG 2.2 AA contrast, keyboard navigation, and semantic HTML." /&gt;
+&lt;link rel="canonical" href="https://example.org/pages/accessibility.html" /&gt;
+&lt;meta property="og:title" content="Accessibility (WCAG 2.2 AA) | FORM / FUNCTION" /&gt;
+&lt;meta property="og:type" content="article" /&gt;
+&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Accessibility (WCAG 2.2 AA)",
+  "inLanguage": "en"
+}
+&lt;/script&gt;</code></pre>
+            <div class="demo-explanation">
+              <strong style="font-size:0.875rem;">Discoverability Rule</strong>
+              <p class="field-hint">Render core educational copy directly in static HTML rather than injecting paragraphs exclusively after JavaScript loads.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="lesson-pager-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

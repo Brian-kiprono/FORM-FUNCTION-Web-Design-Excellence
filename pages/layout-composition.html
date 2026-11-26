@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>02. Layout &amp; Composition | FORM / FUNCTION</title>
+    <meta name="description" content="CSS Grid, Flexbox, bento systems, asymmetric balance, and interactive layout composition demonstrations." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="layout-composition">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Chapter 02 · Foundations</span>
+            <h1>Layout &amp; Composition</h1>
+            <p class="lead">
+              Layout organizes attention. Use CSS Grid for two-dimensional structural architecture, Flexbox for one-dimensional component alignment, and deliberate asymmetry to create focal hierarchy.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card stack-sm">
+              <h3>CSS Grid vs. Flexbox</h3>
+              <p class="field-hint">Grid governs rows and columns simultaneously; Flexbox distributes items along a single axis based on intrinsic content size.</p>
+            </article>
+            <article class="card stack-sm">
+              <h3>Asymmetric Balance</h3>
+              <p class="field-hint">Pairing a wide 1.6fr editorial column with a 1fr reference column establishes rank without visual monotony.</p>
+            </article>
+            <article class="card stack-sm">
+              <h3>Bento Modularity</h3>
+              <p class="field-hint">Mixed-span cells highlight flagship stories in larger frames while keeping supporting summaries compact.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Grid Composition Lab -->
+      <section class="section section-tinted" id="grid-composition-lab" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Live Composition Control</span>
+            <h2>Grid Architecture Explorer</h2>
+            <p class="lead">Switch column tracks and gutter rhythm to observe how the exact same content blocks change visual cadence.</p>
+          </div>
+
+          <div class="lab-shell">
+            <div class="lab-controls">
+              <div class="field">
+                <label class="field-label" for="grid-lab-cols">Track Configuration</label>
+                <select id="grid-lab-cols" class="select">
+                  <option value="3">3 Equal Columns (1fr 1fr 1fr)</option>
+                  <option value="2">2 Equal Columns (1fr 1fr)</option>
+                  <option value="asymmetric">Asymmetric Editorial (1.6fr 1fr)</option>
+                  <option value="1">Single Column Stack (1fr)</option>
+                </select>
+              </div>
+              <div class="field">
+                <div class="lab-slider-head"><label for="grid-lab-gap">Grid Gutter</label><span class="mono" id="grid-lab-gap-val">20px</span></div>
+                <input id="grid-lab-gap" class="range-input" type="range" min="8" max="44" value="20" />
+              </div>
+            </div>
+
+            <div class="lab-preview">
+              <div id="grid-lab-stage" style="display:grid;">
+                <div class="card stack-sm"><strong>01. Primary Anchor</strong><p class="field-hint">Leads the eye across the first reading track.</p></div>
+                <div class="card stack-sm"><strong>02. Supporting Detail</strong><p class="field-hint">Balances density alongside primary copy.</p></div>
+                <div class="card stack-sm"><strong>03. Reference Note</strong><p class="field-hint">Anchors secondary actions or citations.</p></div>
+                <div class="card stack-sm"><strong>04. Continuation</strong><p class="field-hint">Maintains vertical alignment across rows.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Good vs Bad Composition Code Demo -->
+      <section class="section" data-reveal>
+        <div class="container">
+          <div class="demo-frame" data-demo-widget>
+            <div class="demo-toolbar">
+              <div class="segmented" role="group" aria-label="Layout comparison toggle">
+                <button type="button" class="segmented-btn" data-quality-mode="good" data-note="minmax(0, 1fr) prevents long code or unbroken strings from blowing out CSS Grid tracks." aria-pressed="true">Good Practice</button>
+                <button type="button" class="segmented-btn" data-quality-mode="poor" data-note="Bare 1fr tracks have implicit min-width: auto, causing horizontal page overflow when children contain wide content." aria-pressed="false">Poor Practice</button>
+              </div>
+              <div class="cluster">
+                <div class="segmented" role="tablist">
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="preview" aria-selected="true">Live Preview</button>
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="html" aria-selected="false">HTML</button>
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="css" aria-selected="false">CSS</button>
+                </div>
+                <button type="button" class="btn btn-sm btn-secondary" data-copy-code>Copy Code</button>
+              </div>
+            </div>
+            <div class="demo-stage" data-demo-pane="preview">
+              <div data-specimen="good">
+                <div class="grid-2">
+                  <div class="card"><h4>Resilient Track</h4><p class="mono field-hint" style="overflow-wrap:anywhere;">https://example.org/very/long/unbroken/endpoint/path/that/wraps/cleanly</p></div>
+                  <div class="card"><h4>Adjacent Column</h4><p class="field-hint">Maintains exact 50% width without overflowing its container.</p></div>
+                </div>
+              </div>
+              <div data-specimen="poor" hidden>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;border:1px dashed var(--status-error);padding:0.75rem;overflow:hidden;">
+                  <div class="card"><h4>Unconstrained Track</h4><p class="mono field-hint">Bare 1fr without minmax(0, 1fr) pushes sibling columns off-edge on narrow screens.</p></div>
+                  <div class="card"><h4>Squeezed Sibling</h4><p class="field-hint">Compresses unpredictably.</p></div>
+                </div>
+              </div>
+            </div>
+            <pre class="code-panel" data-demo-pane="html" hidden><code>&lt;div class="editorial-grid"&gt;
+  &lt;article class="panel"&gt;...&lt;/article&gt;
+  &lt;aside class="panel"&gt;...&lt;/aside&gt;
+&lt;/div&gt;</code></pre>
+            <pre class="code-panel" data-demo-pane="css" hidden><code>.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 2rem);
+}</code></pre>
+            <div class="demo-explanation">
+              <strong style="font-size:0.875rem;">Technical Explanation</strong>
+              <p class="field-hint" data-specimen-note>minmax(0, 1fr) prevents long code or unbroken strings from blowing out CSS Grid tracks.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="lesson-pager-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

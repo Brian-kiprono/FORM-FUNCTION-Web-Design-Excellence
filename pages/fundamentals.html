@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>01. Design Fundamentals | FORM / FUNCTION</title>
+    <meta name="description" content="Visual hierarchy, typography, color theory, contrast math, spacing, and compositional balance with live interactive laboratories." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="fundamentals">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container">
+          <div class="grid-asymmetric">
+            <div class="stack-md">
+              <span class="kicker">Chapter 01 · Foundations</span>
+              <h1>Design Fundamentals</h1>
+              <p class="lead">
+                Visual hierarchy, typographic scale, contrast, spacing rhythm, alignment, and compositional balance are the structural grammar of every trustworthy interface.
+              </p>
+            </div>
+            <figure class="stack-sm">
+              <div class="media-frame aspect-4-3">
+                <picture>
+                  <source srcset="/src/assets/images/typography_specimen_press_1795692703593.webp" type="image/webp" />
+                  <img src="/src/assets/images/typography_specimen_press_1795692703593.jpg" alt="Metal movable type and open Swiss typography monograph" width="1200" height="900" decoding="async" />
+                </picture>
+              </div>
+              <figcaption class="figure-caption">Precision typographic proportion establishes hierarchy before a visitor reads a single sentence.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Principles Overview Grid -->
+      <section class="section" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Core Principles</span>
+            <h2>Ten pillars of visual clarity</h2>
+          </div>
+          <div class="grid-3">
+            <article class="card stack-sm">
+              <h3>01. Visual Hierarchy</h3>
+              <p class="field-hint">Size, weight, contrast, and space signal what matters first, second, and third.</p>
+            </article>
+            <article class="card stack-sm">
+              <h3>02. Typography &amp; Measure</h3>
+              <p class="field-hint">Constrain prose to 60–75 characters per line with 1.5–1.75 line-height for effortless scanning.</p>
+            </article>
+            <article class="card stack-sm">
+              <h3>03. Color &amp; 60-30-10</h3>
+              <p class="field-hint">Reserve 60% for neutral canvas, 30% for structural surfaces, and 10% for high-intent accents.</p>
+            </article>
+            <article class="card stack-sm">
+              <h3>04. Spacing &amp; Whitespace</h3>
+              <p class="field-hint">Whitespace groups related items and separates distinct concepts without heavy boxes.</p>
+            </article>
+            <article class="card stack-sm">
+              <h3>05. Alignment &amp; Axis</h3>
+              <p class="field-hint">Sharing clean vertical axes reduces visual noise and makes layouts feel engineered.</p>
+            </article>
+            <article class="card stack-sm">
+              <h3>06. Contrast &amp; Balance</h3>
+              <p class="field-hint">Pair readable WCAG AA luminance contrast with deliberate distribution of visual weight.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Typography Laboratory -->
+      <section class="section section-tinted" id="typography-lab" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Laboratory A</span>
+            <h2>Typography &amp; Reading Measure Lab</h2>
+            <p class="lead">Adjust font family, size, weight, line-height, tracking, and line length in ch units to observe how readability transforms.</p>
+          </div>
+
+          <div class="lab-shell">
+            <div class="lab-controls">
+              <div class="field">
+                <label class="field-label" for="lab-type-font">Font Family</label>
+                <select id="lab-type-font" class="select">
+                  <option value="sans">Plus Jakarta Sans (UI / Body)</option>
+                  <option value="serif">Fraunces (Editorial Serif)</option>
+                  <option value="mono">JetBrains Mono (Technical)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="field-label" for="lab-type-weight">Weight</label>
+                <select id="lab-type-weight" class="select">
+                  <option value="400">Regular (400)</option>
+                  <option value="500">Medium (500)</option>
+                  <option value="600">SemiBold (600)</option>
+                </select>
+              </div>
+              <div class="field">
+                <div class="lab-slider-head"><label for="lab-type-size">Font Size</label><span class="mono" id="lab-type-size-val">18px</span></div>
+                <input id="lab-type-size" class="range-input" type="range" min="13" max="24" step="1" value="18" />
+              </div>
+              <div class="field">
+                <div class="lab-slider-head"><label for="lab-type-leading">Line Height</label><span class="mono" id="lab-type-leading-val">1.65</span></div>
+                <input id="lab-type-leading" class="range-input" type="range" min="1.1" max="2.1" step="0.05" value="1.65" />
+              </div>
+              <div class="field">
+                <div class="lab-slider-head"><label for="lab-type-measure">Measure (Width)</label><span class="mono" id="lab-type-measure-val">64ch</span></div>
+                <input id="lab-type-measure" class="range-input" type="range" min="35" max="90" step="1" value="64" />
+              </div>
+              <div class="field">
+                <div class="lab-slider-head"><label for="lab-type-tracking">Letter Spacing</label><span class="mono" id="lab-type-tracking-val">0em</span></div>
+                <input id="lab-type-tracking" class="range-input" type="range" min="-0.03" max="0.1" step="0.005" value="0" />
+              </div>
+              <button id="lab-type-reset" type="button" class="btn btn-secondary btn-sm">Reset Defaults</button>
+            </div>
+
+            <div class="lab-preview">
+              <div class="stack-md">
+                <h3 id="lab-type-heading" style="font-family:var(--font-display);">Proportion governs reading comfort</h3>
+                <p id="lab-type-body">
+                  When lines exceed eighty characters, the reader's eye loses its place when returning to the left margin. When leading is too tight, ascenders and descenders collide visually. Balanced measure and generous line-height invite calm, sustained comprehension across screens.
+                </p>
+              </div>
+              <pre class="code-panel"><code id="lab-type-css"></code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Color & Contrast Laboratory -->
+      <section class="section" id="color-contrast-lab" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Laboratory B</span>
+            <h2>Color &amp; WCAG Contrast Checker</h2>
+            <p class="lead">Test foreground and background luminance pairs in real time against WCAG 2.2 Level AA and AAA thresholds.</p>
+          </div>
+
+          <div class="lab-shell">
+            <div class="lab-controls">
+              <div class="field">
+                <label class="field-label" for="lab-fg-color">Foreground Text (<span class="mono" id="lab-fg-hex">#141413</span>)</label>
+                <input id="lab-fg-color" type="color" value="#141413" style="width:100%;height:42px;border:1px solid var(--border-strong);border-radius:var(--radius-sm);background:none;cursor:pointer;" />
+              </div>
+              <div class="field">
+                <label class="field-label" for="lab-bg-color">Background Surface (<span class="mono" id="lab-bg-hex">#F8F6F1</span>)</label>
+                <input id="lab-bg-color" type="color" value="#F8F6F1" style="width:100%;height:42px;border:1px solid var(--border-strong);border-radius:var(--radius-sm);background:none;cursor:pointer;" />
+              </div>
+              <button id="lab-color-swap" type="button" class="btn btn-secondary btn-sm">Swap Colors</button>
+              <div class="stack-sm">
+                <span class="field-label">Presets</span>
+                <div class="cluster">
+                  <button type="button" class="btn btn-ghost btn-sm" data-color-preset data-fg="#141413" data-bg="#F8F6F1">Ink / Paper</button>
+                  <button type="button" class="btn btn-ghost btn-sm" data-color-preset data-fg="#FFFFFF" data-bg="#B4431E">White / Vermilion</button>
+                  <button type="button" class="btn btn-ghost btn-sm" data-color-preset data-fg="#94A3B8" data-bg="#F8FAFC">Low Contrast Fail</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="lab-preview">
+              <div id="lab-contrast-preview" class="card stack-sm" style="padding:2rem;">
+                <h3 class="h2" style="color:inherit;">Specimen Heading (Large Text)</h3>
+                <p style="color:inherit;max-width:56ch;">
+                  Body copy legibility depends on luminance separation, not aesthetic preference alone. Users in bright daylight or with low vision rely on strict contrast ratios.
+                </p>
+              </div>
+              <div class="grid-4">
+                <div class="card-recessed stack-sm"><span class="field-hint">Contrast Ratio</span><strong class="mono h3" id="lab-contrast-ratio">16.8:1</strong></div>
+                <div class="card-recessed stack-sm"><span class="field-hint">AA Normal Text</span><span id="lab-wcag-aa-normal" class="state-tag state-tag-good">Pass</span></div>
+                <div class="card-recessed stack-sm"><span class="field-hint">AA Large Text</span><span id="lab-wcag-aa-large" class="state-tag state-tag-good">Pass</span></div>
+                <div class="card-recessed stack-sm"><span class="field-hint">AAA Normal</span><span id="lab-wcag-aaa-normal" class="state-tag state-tag-good">Pass</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Spacing & Nested Radius Laboratory -->
+      <section class="section section-tinted" id="spacing-lab" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Laboratory C</span>
+            <h2>Spacing &amp; Nested Radius Geometry</h2>
+            <p class="lead">Observe how outer container padding should exceed inner child gaps, and how nested radii remain concentric.</p>
+          </div>
+          <div class="lab-shell">
+            <div class="lab-controls">
+              <div class="field">
+                <div class="lab-slider-head"><label for="lab-space-pad">Outer Padding</label><span class="mono" id="lab-space-pad-val">28px</span></div>
+                <input id="lab-space-pad" class="range-input" type="range" min="12" max="48" value="28" />
+              </div>
+              <div class="field">
+                <div class="lab-slider-head"><label for="lab-space-gap">Inner Child Gap</label><span class="mono" id="lab-space-gap-val">16px</span></div>
+                <input id="lab-space-gap" class="range-input" type="range" min="4" max="36" value="16" />
+              </div>
+              <div class="field">
+                <div class="lab-slider-head"><label for="lab-space-radius">Outer Radius</label><span class="mono" id="lab-space-radius-val">14px</span></div>
+                <input id="lab-space-radius" class="range-input" type="range" min="0" max="28" value="14" />
+              </div>
+            </div>
+            <div class="lab-preview">
+              <div id="lab-space-stage" style="display:grid;background:var(--bg-subtle);border:1px solid var(--border-strong);">
+                <div id="lab-space-inner" class="card">
+                  <h4>Primary Child Surface</h4>
+                  <p class="field-hint">Concentric corner curvature eliminates awkward optical pinching.</p>
+                </div>
+                <div class="card">
+                  <h4>Sibling Block</h4>
+                  <p class="field-hint">Consistent gap separates peers cleanly.</p>
+                </div>
+              </div>
+              <p id="lab-space-formula" class="mono field-hint"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="lesson-pager-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

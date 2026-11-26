@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>03. Responsive Web Design | FORM / FUNCTION</title>
+    <meta name="description" content="Mobile-first CSS, fluid clamp() typography, container queries, touch targets, and interactive multi-viewport simulator." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="responsive-design">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container">
+          <div class="grid-asymmetric">
+            <div class="stack-md">
+              <span class="kicker">Chapter 03 · Foundations</span>
+              <h1>Responsive Web Design</h1>
+              <p class="lead">
+                True responsiveness is intrinsic fluidity—not patching desktop layouts for phones at the last minute. Combine mobile-first defaults, CSS clamp(), container queries, and comfortable 44px touch targets.
+              </p>
+            </div>
+            <figure class="stack-sm">
+              <div class="media-frame aspect-16-9">
+                <picture>
+                  <source srcset="/src/assets/images/responsive_devices_desk_1795692703665.webp" type="image/webp" />
+                  <img src="/src/assets/images/responsive_devices_desk_1795692703665.jpg" alt="Desktop, tablet, and smartphone aligned on architectural grid mat" width="1280" height="720" decoding="async" />
+                </picture>
+              </div>
+              <figcaption class="figure-caption">Design components to adapt to their container width as well as the global viewport.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Responsive Viewport Simulator Laboratory -->
+      <section class="section section-tinted" id="responsive-lab" data-reveal>
+        <div class="container stack-md">
+          <div class="section-header" style="margin-bottom:0;">
+            <span class="kicker">Laboratory D · Real CSS Container Queries</span>
+            <h2>Interactive Viewport Simulator</h2>
+            <p class="lead">Switch container widths below. The cards inside adapt automatically via real CSS <code>@container</code> rules rather than static screenshots.</p>
+          </div>
+
+          <div class="cluster" style="justify-content:space-between;">
+            <div class="segmented" role="group" aria-label="Viewport size selector">
+              <button type="button" class="segmented-btn" data-viewport-width="340" data-viewport-label="Mobile (340px)" aria-pressed="false">Mobile</button>
+              <button type="button" class="segmented-btn" data-viewport-width="640" data-viewport-label="Tablet (640px)" aria-pressed="false">Tablet</button>
+              <button type="button" class="segmented-btn" data-viewport-width="960" data-viewport-label="Laptop (960px)" aria-pressed="false">Laptop</button>
+              <button type="button" class="segmented-btn" data-viewport-width="100%" data-viewport-label="Desktop (100%)" aria-pressed="true">Desktop</button>
+            </div>
+            <span class="mono field-hint" id="resp-width-readout">Desktop (100%)</span>
+          </div>
+
+          <div class="viewport-stage-outer">
+            <div id="resp-viewport-frame" class="viewport-frame" style="width:100%;">
+              <div class="stack-md">
+                <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;padding-bottom:0.75rem;border-bottom:1px solid var(--border-hairline);">
+                  <strong>Adaptive Editorial Module</strong>
+                  <span class="field-hint">Fluid layout via container-type: inline-size</span>
+                </div>
+                <div class="viewport-cards-demo">
+                  <div class="card-recessed stack-sm"><strong>1-Col on Mobile</strong><p class="field-hint">Stacks vertically below 480px so text never cramps.</p></div>
+                  <div class="card-recessed stack-sm"><strong>2-Col on Tablet</strong><p class="field-hint">Balances medium screens cleanly at 481px–820px.</p></div>
+                  <div class="card-recessed stack-sm"><strong>3-Col on Desktop</strong><p class="field-hint">Utilizes full horizontal breadth above 820px.</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Source Code Inspector -->
+      <section class="section" data-reveal>
+        <div class="container">
+          <div class="demo-frame" data-demo-widget>
+            <div class="demo-toolbar">
+              <strong style="font-size:0.875rem;">Fluid Typography &amp; Container Query Pattern</strong>
+              <div class="cluster">
+                <div class="segmented" role="tablist">
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="css" aria-selected="true">CSS</button>
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="html" aria-selected="false">HTML</button>
+                </div>
+                <button type="button" class="btn btn-sm btn-secondary" data-copy-code>Copy Code</button>
+              </div>
+            </div>
+            <pre class="code-panel" data-demo-pane="css"><code>.hero-title {
+  font-size: clamp(2.25rem, 4.5vw, 4rem);
+  text-wrap: balance;
+}
+
+.card-region {
+  container-type: inline-size;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+@container (max-width: 820px) {
+  .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@container (max-width: 480px) {
+  .card-grid { grid-template-columns: minmax(0, 1fr); }
+}</code></pre>
+            <pre class="code-panel" data-demo-pane="html" hidden><code>&lt;section class="card-region"&gt;
+  &lt;div class="card-grid"&gt;
+    &lt;article class="card"&gt;...&lt;/article&gt;
+    &lt;article class="card"&gt;...&lt;/article&gt;
+    &lt;article class="card"&gt;...&lt;/article&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+            <div class="demo-explanation">
+              <strong style="font-size:0.875rem;">Why Container Queries Matter</strong>
+              <p class="field-hint">Components placed inside a sidebar or modal often have less space than the browser window. Container queries adapt components to their actual slot.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="lesson-pager-mount"></div>
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORM / FUNCTION — Design Meets Usability</title>
+    <meta name="description" content="An interactive digital monograph, design system showcase, and frontend craft laboratory teaching modern web design principles in pure HTML, CSS, and JavaScript." />
+    <meta property="og:title" content="FORM / FUNCTION — Design Meets Usability" />
+    <meta property="og:description" content="Learn professional web design by inspecting real interactive demonstrations, comparing good versus poor implementations, and experimenting in live laboratories." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body data-page-id="home">
+    <header id="site-header-mount" class="site-header"></header>
+    <div id="page-utility-mount"></div>
+
+    <main id="main-content">
+      <!-- 1. Hero Section with Three.js Architectural Sculpture -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div class="meta-line">
+                <span>Editorial Monograph</span>
+                <span aria-hidden="true">·</span>
+                <span>20 Chapters</span>
+                <span aria-hidden="true">·</span>
+                <span>WCAG 2.2 AA</span>
+              </div>
+              <h1>Design meets usability in living code.</h1>
+              <p class="lead">
+                FORM / FUNCTION is an interactive web craft publication and design system laboratory. Instead of static screenshots or abstract theory, every principle is demonstrated through inspectable HTML, CSS, and vanilla JavaScript.
+              </p>
+              <div class="cluster">
+                <a class="btn btn-primary" href="/pages/fundamentals.html">Start Chapter 01</a>
+                <a class="btn btn-secondary" href="/pages/quality-checklist.html">Open Quality Audit</a>
+                <button class="btn btn-ghost" type="button" data-open-search="true">Search Curriculum</button>
+              </div>
+            </div>
+
+            <div class="hero-stage" id="hero-three-container">
+              <canvas id="hero-three-canvas" class="hero-canvas" aria-label="Interactive Three.js golden-ratio architectural geometry"></canvas>
+              <div id="hero-three-fallback" hidden style="position:absolute;inset:0;display:grid;place-items:center;padding:2rem;text-align:center;color:#F4F2EC;">
+                <div>
+                  <p class="h3">Spatial Proportion Study</p>
+                  <p class="field-hint" style="color:#C2BEB4;margin-top:0.5rem;">WebGL is inactive in this browser; core layout and educational tools remain fully operational.</p>
+                </div>
+              </div>
+              <div class="hero-stage-hud">
+                <span>Spatial Proportion Study · Vanilla Three.js</span>
+                <button id="hero-three-toggle" type="button" class="btn btn-sm btn-ghost" style="color:#F4F2EC;border-color:rgba(255,255,255,0.28);">Pause 3D Motion</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-metrics-strip">
+            <div class="metric-item">
+              <span class="metric-value">20</span>
+              <span class="metric-label">Dedicated curriculum pages</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">7</span>
+              <span class="metric-label">Interactive design laboratories</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">48</span>
+              <span class="metric-label">Auditable launch quality criteria</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">0</span>
+              <span class="metric-label">UI frameworks or runtime bloat</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Philosophy & Studio Direction -->
+      <section class="section" data-reveal>
+        <div class="container">
+          <div class="grid-asymmetric">
+            <div class="stack-md">
+              <span class="kicker">Philosophy</span>
+              <h2>A reference built to prove its own standards.</h2>
+              <div class="prose prose-dropcap">
+                <p>
+                  Great web design is neither decoration bolted onto markup nor engineering stripped of human rhythm. It is the deliberate alignment of typographic hierarchy, spatial proportion, accessible interaction, and fast browser execution.
+                </p>
+                <p>
+                  FORM / FUNCTION was built without React, Tailwind, or heavy CSS frameworks to demonstrate how expressive, maintainable, and responsive modern native HTML5, CSS custom properties, and ES modules have become.
+                </p>
+              </div>
+              <blockquote class="pull-quote">
+                “Every visual decision should clarify hierarchy, reduce friction, or invite purposeful interaction.”
+              </blockquote>
+            </div>
+
+            <figure class="stack-sm">
+              <div class="media-frame aspect-16-9">
+                <picture>
+                  <source srcset="/src/assets/images/editorial_studio_architecture_1795692703628.webp" type="image/webp" />
+                  <img
+                    src="/src/assets/images/editorial_studio_architecture_1795692703628.jpg"
+                    alt="Minimalist architectural design desk with grid drafting sheets, brass ruler, and soft morning daylight shadows"
+                    width="1280"
+                    height="720"
+                    decoding="async"
+                    fetchpriority="high"
+                  />
+                </picture>
+              </div>
+              <figcaption class="figure-caption">
+                Fig. 01 — Structural grid sheets and physical proportion instruments inform our digital token architecture.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Signature Feature: Interactive Good vs. Bad Demonstration with Source Code -->
+      <section class="section section-tinted" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Signature Comparison</span>
+            <h2>See why discipline outperforms clutter.</h2>
+            <p class="lead">
+              Switch live between a disorganized interface and a disciplined implementation, then inspect the exact HTML and CSS responsible for the improvement.
+            </p>
+          </div>
+
+          <div class="demo-frame" data-demo-widget>
+            <div class="demo-toolbar">
+              <div class="segmented" role="group" aria-label="Implementation quality toggle">
+                <button
+                  type="button"
+                  class="segmented-btn"
+                  data-quality-mode="good"
+                  data-note="Clear H1-to-body scale ratio, deliberate 60-30-10 surface contrast, generous spacing, and one decisive primary CTA."
+                  aria-pressed="true"
+                >
+                  Good Practice
+                </button>
+                <button
+                  type="button"
+                  class="segmented-btn"
+                  data-quality-mode="poor"
+                  data-note="Competing equal-weight headings, low-contrast muted text, cramped padding, and rival buttons that obscure the main action."
+                  aria-pressed="false"
+                >
+                  Poor Practice
+                </button>
+              </div>
+
+              <div class="cluster">
+                <div class="segmented" role="tablist" aria-label="Code inspector view">
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="preview" aria-selected="true">Live Preview</button>
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="html" aria-selected="false">HTML</button>
+                  <button type="button" role="tab" class="segmented-btn" data-demo-view="css" aria-selected="false">CSS</button>
+                </div>
+                <button type="button" class="btn btn-sm btn-secondary" data-copy-code>Copy Code</button>
+              </div>
+            </div>
+
+            <div class="demo-stage" data-demo-pane="preview">
+              <!-- Good Specimen -->
+              <div data-specimen="good">
+                <div class="card" style="max-width:640px;margin-inline:auto;display:grid;gap:1.25rem;">
+                  <div class="meta-line">
+                    <span class="state-tag state-tag-good">GOOD PRACTICE</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Visual Hierarchy &amp; CTA Clarity</span>
+                  </div>
+                  <h3 style="font-family:var(--font-display);font-size:1.875rem;line-height:1.15;">Annual Sustainability Audit 2026</h3>
+                  <p style="color:var(--text-secondary);max-width:54ch;">
+                    Review verified facility energy metrics, supply-chain benchmarks, and third-party assurance disclosures in one structured brief.
+                  </p>
+                  <div class="cluster">
+                    <button type="button" class="btn btn-primary" data-trigger-toast="Primary CTA clicked: clear focal point.">Download Full Report</button>
+                    <button type="button" class="btn btn-ghost" data-trigger-toast="Secondary action opened summary view.">Read Executive Summary</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Poor Specimen -->
+              <div data-specimen="poor" hidden>
+                <div style="max-width:640px;margin-inline:auto;background:var(--bg-surface);border:1px solid var(--border-strong);padding:10px;">
+                  <div class="meta-line" style="margin-bottom:6px;">
+                    <span class="state-tag state-tag-poor">POOR PRACTICE</span>
+                    <span aria-hidden="true">·</span>
+                    <span>Flat Hierarchy &amp; Competing Actions</span>
+                  </div>
+                  <p style="font-size:14px;font-weight:700;margin-bottom:4px;">ANNUAL SUSTAINABILITY AUDIT 2026 REPORT RELEASE</p>
+                  <p style="font-size:14px;color:#8e8c84;line-height:1.25;margin-bottom:8px;">
+                    Review verified facility energy metrics and supply chain benchmarks and disclosures in one document here click below to view or download now.
+                  </p>
+                  <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                    <button type="button" class="btn btn-sm btn-secondary" data-trigger-toast="All buttons look identical—users hesitate.">Download</button>
+                    <button type="button" class="btn btn-sm btn-secondary" data-trigger-toast="Competing primary weight causes friction.">Summary</button>
+                    <button type="button" class="btn btn-sm btn-secondary" data-trigger-toast="Cluttered action group.">Archive</button>
+                    <button type="button" class="btn btn-sm btn-secondary" data-trigger-toast="Unclear priority.">Share</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <pre class="code-panel" data-demo-pane="html" hidden><code>&lt;article class="brief-card"&gt;
+  &lt;p class="brief-meta"&gt;Annual Brief · Verified Disclosures&lt;/p&gt;
+  &lt;h3 class="brief-title"&gt;Annual Sustainability Audit 2026&lt;/h3&gt;
+  &lt;p class="brief-summary"&gt;
+    Review verified facility energy metrics and assurance disclosures.
+  &lt;/p&gt;
+  &lt;div class="brief-actions"&gt;
+    &lt;button type="button" class="btn-primary"&gt;Download Full Report&lt;/button&gt;
+    &lt;button type="button" class="btn-ghost"&gt;Read Executive Summary&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/article&gt;</code></pre>
+
+            <pre class="code-panel" data-demo-pane="css" hidden><code>.brief-card {
+  display: grid;
+  gap: 1.25rem;
+  padding: 1.75rem;
+  max-width: 40rem;
+  border: 1px solid rgba(20, 20, 19, 0.12);
+  border-radius: 10px;
+}
+
+.brief-title {
+  font-family: "Fraunces", serif;
+  font-size: 1.875rem;
+  line-height: 1.15;
+}
+
+.brief-summary {
+  max-width: 54ch;
+  line-height: 1.65;
+  color: #484640;
+}</code></pre>
+
+            <div class="demo-explanation">
+              <strong style="font-size:0.875rem;">Why it matters</strong>
+              <p class="field-hint" data-specimen-note>
+                Clear H1-to-body scale ratio, deliberate 60-30-10 surface contrast, generous spacing, and one decisive primary CTA.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Bento Showcase of Core Disciplines -->
+      <section class="section" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <span class="kicker">Curriculum Architecture</span>
+            <h2>Twenty chapters across four disciplines.</h2>
+            <p class="lead">
+              Explore foundational craft, reusable component architecture, engineering reliability, and practical launch evaluation.
+            </p>
+          </div>
+
+          <div class="bento-grid">
+            <article class="card card-interactive bento-span-8 stack-md">
+              <div class="meta-line"><span>01 · Foundations</span><span aria-hidden="true">·</span><span>Live Typography, Color &amp; Spacing Labs</span></div>
+              <h3 class="h2">Design Fundamentals &amp; Interactive Laboratories</h3>
+              <p class="prose">
+                Experiment directly with font scale, line-height, measure in ch units, WCAG 2.2 relative luminance contrast math, and nested border-radius geometry.
+              </p>
+              <div class="media-frame aspect-16-9">
+                <picture>
+                  <source srcset="/src/assets/images/typography_specimen_press_1795692703593.webp" type="image/webp" />
+                  <img
+                    src="/src/assets/images/typography_specimen_press_1795692703593.jpg"
+                    alt="Movable metal type blocks beside an open Swiss typography book on warm travertine stone"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+              <div class="cluster">
+                <a class="btn btn-primary" href="/pages/fundamentals.html">Open Fundamentals &amp; Labs</a>
+                <a class="btn btn-ghost" href="/pages/layout-composition.html">Layout &amp; Grid</a>
+              </div>
+            </article>
+
+            <article class="card card-interactive bento-span-4 stack-md">
+              <div class="meta-line"><span>05 · WCAG 2.2 AA</span></div>
+              <h3>Accessibility First</h3>
+              <p class="field-hint" style="font-size:0.9375rem;line-height:1.6;">
+                Semantic landmarks, keyboard focus management, contrast checking, and reduced-motion discipline treated as core architecture—never an afterthought.
+              </p>
+              <a class="text-link" href="/pages/accessibility.html">Explore Accessibility Lab →</a>
+            </article>
+
+            <article class="card card-interactive bento-span-4 stack-md">
+              <div class="meta-line"><span>11 · Design System</span></div>
+              <h3>UI Component Library</h3>
+              <p class="field-hint" style="font-size:0.9375rem;line-height:1.6;">
+                Inspect buttons, inputs, modals, tabs, accordions, toasts, and data tables across default, hover, focus, loading, empty, and error states.
+              </p>
+              <a class="text-link" href="/pages/component-library.html">Inspect Components →</a>
+            </article>
+
+            <article class="card card-interactive bento-span-4 stack-md">
+              <div class="meta-line"><span>03 · Viewport Simulator</span></div>
+              <h3>Responsive Craft</h3>
+              <p class="field-hint" style="font-size:0.9375rem;line-height:1.6;">
+                Preview real container-query and CSS Grid adaptation across 375px mobile, 768px tablet, 1024px laptop, and 1280px desktop viewports.
+              </p>
+              <a class="text-link" href="/pages/responsive-design.html">Test Responsive Lab →</a>
+            </article>
+
+            <article class="card card-interactive bento-span-4 stack-md">
+              <div class="meta-line"><span>16 · Spatial WebGL</span></div>
+              <h3>Advanced 3D &amp; Motion</h3>
+              <p class="field-hint" style="font-size:0.9375rem;line-height:1.6;">
+                Vanilla Three.js lighting and geometry controls paired with restrained GSAP choreography and magnetic pointer micro-interactions.
+              </p>
+              <a class="text-link" href="/pages/advanced-design.html">Enter 3D Studio →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Quality Evaluation Preview & Final CTA -->
+      <section class="section" data-reveal>
+        <div class="container">
+          <div class="grid-2" style="align-items:center;">
+            <figure class="stack-sm">
+              <div class="media-frame aspect-16-9">
+                <picture>
+                  <source srcset="/src/assets/images/responsive_devices_desk_1795692703665.webp" type="image/webp" />
+                  <img
+                    src="/src/assets/images/responsive_devices_desk_1795692703665.jpg"
+                    alt="Overhead view of desktop display, tablet, and smartphone aligned on a geometric drafting grid"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+              <figcaption class="figure-caption">
+                Fig. 02 — Consistent structural proportions tested across desktop, tablet, and handheld devices.
+              </figcaption>
+            </figure>
+
+            <div class="stack-md">
+              <span class="kicker">Practical Evaluation</span>
+              <h2>Audit your own website against 48 launch criteria.</h2>
+              <p class="prose">
+                Use the built-in Website Quality Evaluation Tool to verify visual hierarchy, responsiveness, WCAG 2.2 AA accessibility, Core Web Vitals readiness, SEO metadata, and frontend security—then export a clean Markdown audit report.
+              </p>
+              <div class="cluster">
+                <a class="btn btn-primary" href="/pages/quality-checklist.html">Launch Evaluation Checklist</a>
+                <a class="btn btn-secondary" href="/pages/resources.html">Browse Reference Directory</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>
